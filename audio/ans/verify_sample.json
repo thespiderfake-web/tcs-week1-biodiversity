@@ -1,0 +1,432 @@
+{
+ "u35-q6": {
+  "ratio": 0.984,
+  "diffs": [
+   [
+    "replace",
+    "twenty twenty three two marks so learn this",
+    "twenty twenty three to marx so learn this"
+   ],
+   [
+    "replace",
+    "value add thus rh whittaker's gamma diversity covers",
+    "value add thus our age wittaker's gamma diversity covers"
+   ]
+  ]
+ },
+ "u35-q26": {
+  "ratio": 0.983,
+  "diffs": [
+   [
+    "replace",
+    "the tiger and tripura's western hoolock gibbon",
+    "the tiger and tripuras western hulau gibbon"
+   ],
+   [
+    "replace",
+    "and tripura's western hoolock gibbon are endangered",
+    "and tripuras western hulau gibbon are endangered"
+   ],
+   [
+    "replace",
+    "threatened and least concern species are not",
+    "threatened and least concerned species are not"
+   ],
+   [
+    "replace",
+    "threatened and least concern not threatened memory",
+    "threatened and least concerned not threatened memory"
+   ],
+   [
+    "insert",
+    "the three categories",
+    "the three categories thank you for watching"
+   ]
+  ]
+ },
+ "u35-q39": {
+  "ratio": 0.974,
+  "diffs": [
+   [
+    "replace",
+    "question thirty nine give a",
+    "qthirty nine give a"
+   ],
+   [
+    "replace",
+    "threats hippo plus c it is the",
+    "threats hippo plus sea it is the"
+   ],
+   [
+    "replace",
+    "it is the c notice how the",
+    "it is the sea notice how the"
+   ],
+   [
+    "delete",
+    "pests and diseases part one impact on species",
+    "pests and diseases impact on species"
+   ],
+   [
+    "delete",
+    "step of warming part two impact on ecosystems",
+    "step of warming impact on ecosystems"
+   ],
+   [
+    "replace",
+    "walk the hub centre climate change a",
+    "walk the hub center climate change a"
+   ],
+   [
+    "insert",
+    "waves over mangroves sea level rise",
+    "waves over mangroves a sea level rise"
+   ],
+   [
+    "replace",
+    "this is the c of hippo plus",
+    "this is the sea of hippo plus"
+   ],
+   [
+    "replace",
+    "of hippo plus c in question thirty",
+    "of hippo plus sea in question thirty"
+   ]
+  ]
+ },
+ "u35-q58": {
+  "ratio": 0.933,
+  "diffs": [
+   [
+    "replace",
+    "real knowledge not memorised words intro tripura",
+    "real knowledge not memorized words intro tripura"
+   ],
+   [
+    "replace",
+    "national park and phayre's langur trishna sanctuary",
+    "national park and fairs langur trishna sanctuary"
+   ],
+   [
+    "replace",
+    "holds bison or rajbari national park for",
+    "holds bison or rajbadi national park for"
+   ],
+   [
+    "replace",
+    "largest protected area rowa sanctuary is the",
+    "largest protected area rova sanctuary is the"
+   ],
+   [
+    "replace",
+    "and a spectacled phayre's langur inside trishna",
+    "and a spectacled fairs langur inside trishna"
+   ],
+   [
+    "replace",
+    "the biggest circle rowa a tiny dot",
+    "the biggest circle rova a tiny dot"
+   ],
+   [
+    "replace",
+    "tigers go running stgr sepahijala trishna gumti",
+    "tigers go running stg are sepahijala trishna gumti"
+   ],
+   [
+    "replace",
+    "sepahijala trishna gumti rowa two parks hide",
+    "sepahijala trishna gumti rova two parks hide"
+   ],
+   [
+    "replace",
+    "gumti is giant rowa is little question",
+    "gumti is giant rova is little question"
+   ],
+   [
+    "replace",
+    "hundred eighty nine point five four square kilometres",
+    "hundred eighty nine fifty four sq km"
+   ],
+   [
+    "replace",
+    "point five four square kilometres the largest rowa",
+    "nine fifty four sq km the largest rova"
+   ],
+   [
+    "replace",
+    "kilometres the largest rowa zero point eight",
+    "km the largest rova zero eighty six"
+   ],
+   [
+    "replace",
+    "largest rowa zero point eight six square kilometres",
+    "largest rova zero eighty six sq km"
+   ],
+   [
+    "replace",
+    "point eight six square kilometres the smallest clouded",
+    "zero eighty six sq km the smallest clouded"
+   ]
+  ]
+ },
+ "u35-q65": {
+  "ratio": 0.945,
+  "diffs": [
+   [
+    "replace",
+    "rudrasagar lake at melaghar in sepahijala is",
+    "rudrasagar lake at melghar in sepahijala is"
+   ],
+   [
+    "replace",
+    "drains into the gomati diagram a two",
+    "drains into the gomti diagram a to"
+   ],
+   [
+    "replace",
+    "gomati diagram a two column table threat",
+    "gomti diagram a to column table threat"
+   ],
+   [
+    "replace",
+    "catchment treatment and de silting farm chemicals less",
+    "catchment treatment and desilting farm chemicals less"
+   ],
+   [
+    "replace",
+    "farm chemicals less fertiliser water hyacinth removal",
+    "farm chemicals less fertilizer water hyacinth removal"
+   ],
+   [
+    "replace",
+    "in the catchment send heavy silt in",
+    "in the catchment scent heavy silt in"
+   ],
+   [
+    "replace",
+    "chemicals and weed fertiliser and pesticide run",
+    "chemicals and weed fertilizer and pesticide runoff"
+   ],
+   [
+    "replace",
+    "fertiliser and pesticide run off enter and invasive",
+    "fertilizer and pesticide runoff enter an invasive"
+   ],
+   [
+    "replace",
+    "run off enter and invasive water hyacinth",
+    "pesticide runoff enter an invasive water hyacinth"
+   ],
+   [
+    "replace",
+    "catchment treatment and de silting plant trees on",
+    "catchment treatment and desilting plant trees on"
+   ],
+   [
+    "replace",
+    "row two a fertiliser bag cured by",
+    "row two a fertilizer bag cured by"
+   ],
+   [
+    "insert",
+    "of water hyacinth cured by pulling",
+    "of water hyacinth cured by pulling it out cured by pulling"
+   ],
+   [
+    "replace",
+    "spray smother shore four s problems and four",
+    "spray smother shore fours problems and four"
+   ],
+   [
+    "replace",
+    "dharohar can save rudrasagar fix silt first",
+    "dharohar can save rudra sagar fix silt first"
+   ]
+  ]
+ },
+ "u35-q79": {
+  "ratio": 0.955,
+  "diffs": [
+   [
+    "replace",
+    "critically examine the van sanrakshan evam samvardhan adhiniyam",
+    "critically examine the vansanrakshan evam samvardhan adhinyam"
+   ],
+   [
+    "replace",
+    "sanrakshan evam samvardhan adhiniyam twenty twenty three",
+    "vansanrakshan evam samvardhan adhinyam twenty twenty three"
+   ],
+   [
+    "replace",
+    "criticism intro the van sanrakshan evam samvardhan adhiniyam",
+    "criticism intro the vansanrakshan evam samvardhan adhinyam"
+   ],
+   [
+    "replace",
+    "sanrakshan evam samvardhan adhiniyam twenty twenty three",
+    "vansanrakshan evam samvardhan adhinyam twenty twenty three"
+   ],
+   [
+    "replace",
+    "with effect from first december twenty twenty",
+    "with effect from onest december twenty twenty"
+   ],
+   [
+    "replace",
+    "twenty three diagram a two column table changes",
+    "twenty three diagram atwo column table changes"
+   ],
+   [
+    "replace",
+    "exemption zoos and eco tourism as forestry concerns",
+    "exemption zoos and ecotourism as forestry concerns"
+   ],
+   [
+    "replace",
+    "within one hundred kilometres for strategic linear",
+    "within one hundred km for strategic linear"
+   ],
+   [
+    "replace",
+    "on or before twelfth december nineteen ninety",
+    "on or before twelveth december nineteen ninety"
+   ],
+   [
+    "replace",
+    "protected areas and eco tourism in approved forest",
+    "protected areas and ecotourism in approved forest"
+   ],
+   [
+    "replace",
+    "the critical view gain border roads and",
+    "the critical view again border roads and"
+   ],
+   [
+    "replace",
+    "fast border road gain on the right",
+    "fast border road again on the right"
+   ],
+   [
+    "replace",
+    "how a critically examine answer should end",
+    "how a critically examined answer should end"
+   ]
+  ]
+ },
+ "u35-q90": {
+  "ratio": 0.991,
+  "diffs": [
+   [
+    "replace",
+    "walk the hub centre fra four rights",
+    "walk the hub center fra four rights"
+   ],
+   [
+    "replace",
+    "security a bamboo seller for income and",
+    "security a bamboo cellar for income and"
+   ],
+   [
+    "replace",
+    "that balance is the mature answer",
+    "that balance is a mature answer"
+   ]
+  ]
+ },
+ "u35-q100": {
+  "ratio": 0.997,
+  "diffs": [
+   [
+    "replace",
+    "act two thousand two protect india against",
+    "act two thousand to protect india against"
+   ]
+  ]
+ },
+ "sp-4": {
+  "ratio": 0.99,
+  "diffs": [
+   [
+    "replace",
+    "six marks and rpscras mains twenty sixteen",
+    "six marks and our pscras mains twenty sixteen"
+   ],
+   [
+    "replace",
+    "percent law of lindeman the rest is",
+    "percent law of lindemann the rest is"
+   ],
+   [
+    "replace",
+    "the mind map centre pond trophic levels",
+    "the mind map center pond trophic levels"
+   ]
+  ]
+ },
+ "sp-20": {
+  "ratio": 0.957,
+  "diffs": [
+   [
+    "replace",
+    "sheet is labelled sp twenty five what is",
+    "sheet is labelled sptwenty five what is"
+   ],
+   [
+    "replace",
+    "one coconut one amaltas three mppsc mains",
+    "one coconut one amalthas three mppsc mains"
+   ],
+   [
+    "replace",
+    "slowly n equals two plus eight plus",
+    "slowly n equals to plus eight plus"
+   ],
+   [
+    "replace",
+    "minus one mango two times one two",
+    "minus one mango to times one two"
+   ],
+   [
+    "replace",
+    "zero is zero amaltas three times two",
+    "zero is zero amal thas three times two"
+   ],
+   [
+    "replace",
+    "total sixty four so d equals sixty four",
+    "total sixty four diversity equals sixty four"
+   ],
+   [
+    "replace",
+    "ten about zero point three zero and the index",
+    "ten about zero thirty and the index"
+   ],
+   [
+    "replace",
+    "one minus zero point three zero which is zero",
+    "one minus zero thirty which is zero"
+   ],
+   [
+    "replace",
+    "which is zero point seven zero now look at",
+    "which is zero seventy now look at"
+   ],
+   [
+    "replace",
+    "the mind map centre simpson's index four",
+    "the mind map center simpson's index four"
+   ],
+   [
+    "replace",
+    "d equals zero point three zero one minus d",
+    "d equals zero thirty one minus d"
+   ],
+   [
+    "replace",
+    "d equals zero point seven zero your printed memory",
+    "d equals zero seventy your printed memory"
+   ]
+  ]
+ }
+}
