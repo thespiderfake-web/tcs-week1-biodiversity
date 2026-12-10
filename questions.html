@@ -1,0 +1,1298 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Week 1 Question Pack</title><style>
+@page { size: 420mm 297mm; margin: 7mm 8mm 11mm 8mm; }
+body { font-family: 'Segoe UI', Arial, sans-serif; font-size: 15pt; line-height: 1.38; color: #1d1d1d; }
+h1 { font-size: 26pt; color: #0b4f2e; border-bottom: 3px solid #0b4f2e; margin: 0 0 4mm; }
+h2 { font-size: 20pt; color: #0d47a1; margin: 4mm 0 1.5mm; break-after: avoid; }
+h3 { font-size: 16.5pt; color: #4a148c; margin: 4mm 0 1.5mm; break-after: avoid; }
+p, li { margin: 1.2mm 0; }
+table { border-collapse: collapse; width: 100%; margin: 2mm 0 3mm; break-inside: auto; font-size: 14pt; }
+tr { break-inside: avoid; }
+th, td { border: 1px solid #8a8a8a; padding: 1.6mm 2.4mm; vertical-align: top; }
+th { background: #e8f1ea; }
+img { display: block; max-width: 100%; max-height: 140mm; margin: 3mm auto 1mm; break-inside: avoid; }
+p:has(> img) { break-inside: avoid; margin: 2mm 0; }
+em { color: #333; }
+.src { font-size: 11.5pt; color: #555; border-left: 4px solid #0b4f2e; padding-left: 3mm; }
+.unit { break-before: auto; margin-top: 4mm; columns: 2; column-gap: 9mm; column-rule: 1px solid #d5d5d5; }
+.unit h1, .unit p:has(> img), .unit p:has(> img) + p, .unit .src { column-span: all; }
+.unit table { font-size: 13.5pt; }
+.cover { break-after: page; text-align: center; padding-top: 50mm; }
+.cover h1 { border: none; font-size: 40pt; }
+.cover p { font-size: 18pt; }
+mark.y { background: #fff3a0; padding: 0 1px; }
+mark.p { background: #ffd6e8; padding: 0 1px; }
+mark.b { background: #d6ebff; padding: 0 1px; }
+mark.g { background: #d4f5d4; padding: 0 1px; }
+mark.o { background: #ffe0b2; padding: 0 1px; }
+strong { color: #8b0000; }
+h1 strong, h2 strong, h3 strong { color: inherit; }
+.footer { position: fixed; bottom: -9mm; left: 0; right: 0; font-size: 10.5pt; color: #666; text-align: center; }
+.key { break-before: page; }
+.recall { font-size: 13.5pt; line-height: 1.25; }
+.recall li { margin: 0.3mm 0; }
+.qcols { columns: 2; column-gap: 12mm; column-rule: 1px solid #d5d5d5; }
+.qcols h1 { column-span: all; }
+.frame { border: 2px solid #0d47a1; background: #eef4ff; border-radius: 3mm; padding: 1mm 4mm; margin: 3mm 0; break-inside: avoid; }
+.keyline { border: 2px dashed #b26a00; background: #fff8e1; border-radius: 3mm; padding: 0.5mm 4mm; margin: 3mm 0; break-inside: avoid; }
+.case { border-left: 7px solid #2e7d32; background: #f1f8e9; padding: 1mm 4mm; margin: 3mm 0; break-inside: avoid; }
+.india { border: 2px solid #f9a825; background: #fffde7; border-radius: 3mm; padding: 1mm 4mm; margin: 3mm 0; break-inside: avoid; }
+.frame, .keyline, .case, .india { display: block; width: 100%; box-sizing: border-box; break-inside: auto !important; }
+.mq1, .mq2, .mq3, .mq4, .mq5 { display: block; box-sizing: border-box; border-left: 8px solid; border-radius: 2mm; padding: 0.5mm 4mm; margin: 2.5mm 0; }
+.mq1 { border-color: #1565c0; background: #e8f1fd; } .mq2 { border-color: #2e7d32; background: #edf7ed; }
+.mq3 { border-color: #c62828; background: #fdecec; } .mq4 { border-color: #ef6c00; background: #fff3e0; }
+.mq5 { border-color: #6a1b9a; background: #f5ecfa; }
+.mq1 li, .mq2 li, .mq3 li, .mq4 li, .mq5 li { margin: 1.2mm 0; }
+.op { display: block; padding-left: 9mm; line-height: 1.35; }
+.qi { display: block; margin-top: 1.2mm; }
+.pbreak { break-before: page; }
+.qcols p { break-inside: avoid; }
+.vis { column-span: all; display: grid; grid-template-columns: fit-content(215mm) 1fr; gap: 7mm; align-items: start; margin: 2.5mm 0 3mm; padding: 2mm 3mm; border: 1.5px solid #c5d3dc; border-radius: 3mm; background: #fbfdfe; break-inside: auto; }
+.unit .vis p:has(> img), .unit .vis p:has(> img) + p { column-span: none; }
+.vis img { height: 108mm; width: auto; max-width: 205mm; margin: 0 auto 1mm; }
+.vis-img em { display: block; max-width: 160mm; }
+.vis-img p { margin: 0.8mm 0; }
+.vis-img em { font-size: 12.5pt; }
+.vis-txt h2, .vis-txt h3 { margin-top: 0; }
+.vis-txt { font-size: 14.5pt; }
+.vis-txt table { font-size: 13pt; }
+blockquote { border-left: 4px solid #999; margin: 2mm 0; padding-left: 4mm; color: #333; }
+</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  /* web view: overrides the A3 print layout */
+  body { font-size: 17px; line-height: 1.6; max-width: 1150px; margin: 0 auto; padding: 0 16px 60px; background: #fbfdfb; }
+  h1 { font-size: 28px; } h2 { font-size: 23px; scroll-margin-top: 70px; } h3 { font-size: 19px; }
+  table { font-size: 15px; display: block; overflow-x: auto; } .unit table { font-size: 15px; }
+  th, td { padding: 6px 9px; }
+  .unit { columns: 1 !important; scroll-margin-top: 70px; }
+  .cover { padding-top: 20px !important; } .cover h1 { font-size: 34px !important; } .cover p { font-size: 18px !important; }
+  img { max-height: none !important; height: auto !important; width: 100%; max-width: 900px; border-radius: 8px; border: 1px solid #dde5dd; background: #fff; cursor: zoom-in; }
+  .vis { display: grid !important; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 22px; align-items: start; margin: 14px 0; }
+  .vis .vis-img { position: sticky; top: 64px; }
+  @media (max-width: 820px) { .vis { grid-template-columns: 1fr; } .vis .vis-img { position: static; } }
+  .topbar { position: sticky; top: 0; z-index: 10; background: #064e3b; color: #fff; margin: 0 -16px 18px; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; font: 600 14px 'Segoe UI', Arial, sans-serif; }
+  .topbar a { color: #d1fae5; text-decoration: none; background: rgba(255,255,255,.1); padding: 5px 10px; border-radius: 8px; }
+  .topbar a:hover { background: rgba(255,255,255,.22); }
+  .topbar .t { margin-right: auto; color: #fff; }
+  .toc { background: #ecfdf5; border: 1px solid #a7f3d0; border-radius: 10px; padding: 10px 16px; margin: 10px 0 18px; }
+  .toc a { color: #065f46; } .toc li { margin: 3px 0; }
+  .note-fix { font-size: 13px; color: #555; background: #fff7ed; border: 1px solid #fed7aa; border-radius: 8px; padding: 8px 12px; }
+  #zoom { display: none; position: fixed; inset: 0; background: rgba(15,23,42,.92); z-index: 50; align-items: center; justify-content: center; padding: 12px; cursor: zoom-out; }
+  #zoom img { max-width: 100%; max-height: 100%; width: auto; cursor: zoom-out; }
+  @media print { .topbar, .toc, .note-fix { display: none; } }
+</style>
+</head><body><div class="topbar"><span class="t">Week 1 · Question pack</span><a href="./index.html">&larr; Topic cards and voice lessons</a><a href="./notes.html">Full notes</a><a href="./questions.html">Question pack</a><a href="./pdf/Week1_Biodiversity_Ecology_STUDY_NOTES.pdf" target="_blank" rel="noopener">Notes PDF</a><a href="./pdf/Week1_Biodiversity_Ecology_QUESTION_PACK.pdf" target="_blank" rel="noopener">Question pack PDF</a></div><div class="toc"><strong>Contents</strong><ol><li><a href="#q1">Topic 1 · Ecosystem: meaning, structure, function and types</a></li><li><a href="#q2">Topic 2 · Food chain, food web and energy flow</a></li><li><a href="#q3">Topic 3 · Ecological pyramids</a></li><li><a href="#q4">Topic 4 · Population ecology and the Gaia hypothesis</a></li><li><a href="#q5">Topic 5 · How species live together; key ecology words</a></li><li><a href="#q6">Topic 6 · Productivity, decomposition, nutrient cycles and succession</a></li><li><a href="#q7">Topic 7 · Biomes and water ecosystems (lakes, coral reefs, mangroves)</a></li><li><a href="#q8">Topic 8 · Biodiversity: levels, measures and value</a></li><li><a href="#q9">Topic 9 · Hotspots, megadiverse countries and endemic species</a></li><li><a href="#q10">Topic 10 · Threats, IUCN Red List and Red Data Book</a></li><li><a href="#q11">Topic 11 · Conservation: in-situ, ex-situ, protected areas and species projects</a></li><li><a href="#q12">Topic 12 · Tripura: protected areas, forests and Rudrasagar</a></li><li><a href="#q13">Topic 13 · Constitution and the Wildlife (Protection) Act 1972</a></li><li><a href="#q14">Topic 14 · Forest laws and the Forest Rights Act 2006</a></li><li><a href="#q15">Topic 15 · Biological Diversity Act 2002</a></li><li><a href="#q16">Practice test · 25 marks, 45 minutes</a></li></ol></div><div class="qcols">
+<h1>Week 1 Question Pack — Biodiversity and Ecology</h1>
+<p><strong>How to use:</strong> the questions follow the 15 topics of the Week 1 notes. In every topic you get, in this order: <strong>A. Objective (1 mark)</strong> → <strong>B. Very short (2 marks)</strong> → <strong>C. Short (5 marks)</strong>. Real past questions come first, then the most probable ones. Options are printed one below the other, as in the TPSC paper. Write only the option letter for a 1-mark answer. The answer key is at the end, topic by topic, with the same question numbers. Try every question before you look at the key.</p>
+<p><strong>Labels:</strong> <strong>[PYQ year]</strong> = a genuine TPSC past question, wording as printed (scan page given) · <strong>[Probable]</strong> = a likely question written from the notes · <em>(UPSC-based)</em> = a UPSC Prelims question rewritten in the TPSC one-fact style · <strong>★</strong> = higher priority, with the reason.</p>
+<p><strong>Real paper instructions (<mark class='y'>2021</mark>):</strong> "Answer any five (5) questions out of the six questions given below. Select the correct answer and write in answer script from the options given below." Very short answers: 40–50 words. Short answers: about 60–65 words in compact points.</p>
+<table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Syllabus line</th>
+<th>Past questions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Ecosystem: meaning, structure, function and types</td>
+<td>§2 Ecosystem definition, structure and function; types of ecosystem</td>
+<td>1</td>
+</tr>
+<tr>
+<td>2. Food chain, food web and energy flow</td>
+<td>§2 Energy flow, food chain and food web</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3. Ecological pyramids</td>
+<td>§2 Ecological pyramids</td>
+<td>2</td>
+</tr>
+<tr>
+<td>4. Population ecology and the Gaia hypothesis</td>
+<td>Week 1 plan: population ecology; PYQs <mark class='y'>2021</mark>, <mark class='y'>2023</mark></td>
+<td>3</td>
+</tr>
+<tr>
+<td>5. How species live together; key ecology words</td>
+<td>§2 structure and function (biotic interactions, niche, ecotone)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6. Productivity, decomposition, nutrient cycles and succession</td>
+<td>§2 function of ecosystem</td>
+<td>—</td>
+</tr>
+<tr>
+<td>7. Biomes and water ecosystems (lakes, coral reefs, mangroves)</td>
+<td>§2 Types of ecosystem</td>
+<td>1</td>
+</tr>
+<tr>
+<td>8. Biodiversity: levels, measures and value</td>
+<td>§1 Types of biodiversity; genetic, species, ecosystem; importance</td>
+<td>4</td>
+</tr>
+<tr>
+<td>9. Hotspots, megadiverse countries and endemic species</td>
+<td>§1 Hot spots; mega diversity countries; endemic species</td>
+<td>1</td>
+</tr>
+<tr>
+<td>10. Threats, <mark class='b'>IUCN</mark> Red List and Red Data Book</td>
+<td>§1 Threats; rare, endangered, threatened species; Red Data Book; §7 <mark class='b'>IUCN</mark></td>
+<td>2</td>
+</tr>
+<tr>
+<td>11. Conservation: in-situ, ex-situ, protected areas and species projects</td>
+<td>§1 In-situ and ex-situ conservation; §7 MAB</td>
+<td>—</td>
+</tr>
+<tr>
+<td>12. <mark class='g'>Tripura</mark>: protected areas, forests and <mark class='g'>Rudrasagar</mark></td>
+<td>Week 1 plan: <mark class='g'>Tripura</mark> sanctuaries and <mark class='g'>Rudrasagar</mark></td>
+<td>—</td>
+</tr>
+<tr>
+<td>13. Constitution and the <mark class='p'>Wildlife (Protection) Act 1972</mark></td>
+<td>§6 Environmental Protection Acts: Wildlife</td>
+<td>—</td>
+</tr>
+<tr>
+<td>14. Forest laws and the <mark class='p'>Forest Rights Act 2006</mark></td>
+<td>§6 Environmental Protection Acts: Forest</td>
+<td>—</td>
+</tr>
+<tr>
+<td>15. <mark class='p'>Biological Diversity Act 2002</mark></td>
+<td>§6 Environmental Protection Acts: Bio-Diversity</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="q1">Topic 1 · Ecosystem: meaning, structure, function and types</h2>
+<p><em>Syllabus: §2 Ecosystem definition, structure and function; types of ecosystem.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq1">
+<p><strong>1.</strong> <strong>[PYQ <mark class='y'>2019</mark>]</strong> The driving force for an ecosystem is : <em>(TPSC GS-I <mark class='y'>2019</mark>; scan p.16)</em>
+<span class='op'>(a) Producers</span>
+<span class='op'>(b) Consumers</span>
+<span class='op'>(c) Biomass</span>
+<span class='op'>(d) Solar energy</span></p>
+<p><strong>2.</strong> <strong>[Probable]</strong> The term "ecosystem" was coined by:
+<span class='op'>(a) Haeckel</span>
+<span class='op'>(b) Tansley</span>
+<span class='op'>(c) Odum</span>
+<span class='op'>(d) Elton</span></p>
+<p><strong>3.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The best description of an "ecosystem" is:
+<span class='op'>(a) a community of organisms interacting with one another</span>
+<span class='op'>(b) the part of the Earth where life exists</span>
+<span class='op'>(c) a community of organisms together with the environment in which they live</span>
+<span class='op'>(d) the flora and fauna of an area</span></p>
+<p><strong>4.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> In a food chain, the decomposers are:
+<span class='op'>(a) viruses</span>
+<span class='op'>(b) fungi and bacteria</span>
+<span class='op'>(c) green plants</span>
+<span class='op'>(d) herbivores</span></p>
+<p><strong>5.</strong> <strong>[Probable]</strong> Consumers are also called:
+<span class='op'>(a) autotrophs</span>
+<span class='op'>(b) phagotrophs</span>
+<span class='op'>(c) osmotrophs</span>
+<span class='op'>(d) chemotrophs</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>6.</strong> <strong>[Probable]</strong> Scavengers, detritivores and saprotrophs — one line and one example each.</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>7.</strong> <strong>[Probable]</strong> Explain the structure and function of an ecosystem with a diagram.</p>
+<h2 id="q2">Topic 2 · Food chain, food web and energy flow</h2>
+<p><em>Syllabus: §2 Energy flow, food chain and food web.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq1">
+<p><strong>8.</strong> <strong>[Probable]</strong> In which ecosystem does the grazing food chain carry most of the energy? <em>(★ syllabus: food chains)</em>
+<span class='op'>(a) Forest</span>
+<span class='op'>(b) Grassland</span>
+<span class='op'>(c) Aquatic</span>
+<span class='op'>(d) Desert</span></p>
+<p><strong>9.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The correct sequence of a food chain is:
+<span class='op'>(a) diatoms → crustaceans → herrings</span>
+<span class='op'>(b) crustaceans → diatoms → herrings</span>
+<span class='op'>(c) diatoms → herrings → crustaceans</span>
+<span class='op'>(d) herrings → crustaceans → diatoms</span></p>
+<p><strong>10.</strong> <strong>[Probable]</strong> The Greek word <em>trophe</em> (as in "trophic level") means:
+<span class='op'>(a) energy</span>
+<span class='op'>(b) level</span>
+<span class='op'>(c) nourishment</span>
+<span class='op'>(d) chain</span></p>
+<p><strong>11.</strong> <strong>[Probable]</strong> The flow of energy in an ecosystem is:
+<span class='op'>(a) cyclic</span>
+<span class='op'>(b) one-way (unidirectional)</span>
+<span class='op'>(c) two-way</span>
+<span class='op'>(d) reversible</span></p>
+<p><strong>12.</strong> <strong>[Probable]</strong> By the <mark class='y'>10%</mark> law, if producers hold 10,000 J, the secondary consumers get about:
+<span class='op'>(a) 1,000 J</span>
+<span class='op'>(b) 100 J</span>
+<span class='op'>(c) 10 J</span>
+<span class='op'>(d) 1 J</span></p>
+<p><strong>13.</strong> <strong>[Probable]</strong> Net primary productivity (NPP) equals:
+<span class='op'>(a) GPP + R</span>
+<span class='op'>(b) GPP − R</span>
+<span class='op'>(c) R − GPP</span>
+<span class='op'>(d) GPP × R</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>14.</strong> <strong>[Probable]</strong> Grazing food chain vs detritus food chain. <em>(★ syllabus: food chains)</em></p>
+<p><strong>15.</strong> <strong>[Probable]</strong> What is a food web? Why is it more stable than a food chain? <em>(★ syllabus: food web)</em></p>
+<p><strong>16.</strong> <strong>[Probable]</strong> Why does a food chain rarely have more than 4–5 levels?</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>17.</strong> <strong>[Probable]</strong> Explain the flow of energy in an ecosystem. Why is it unidirectional?</p>
+<h2 id="q3">Topic 3 · Ecological pyramids</h2>
+<p><em>Syllabus: §2 Ecological pyramids.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq1">
+<p><strong>18.</strong> <strong>[PYQ <mark class='y'>2019</mark>]</strong> The number of individuals decreases from producer level to consumer level in : <em>(TPSC GS-I <mark class='y'>2019</mark>; scan p.16)</em>
+<span class='op'>(a) Pyramid of number</span>
+<span class='op'>(b) Pyramid of biomass</span>
+<span class='op'>(c) Pyramid of energy</span>
+<span class='op'>(d) None of the above</span></p>
+<p><strong>19.</strong> <strong>[Probable]</strong> In which ecosystem is the pyramid of biomass inverted? <em>(★ syllabus: pyramids)</em>
+<span class='op'>(a) Grassland</span>
+<span class='op'>(b) Forest</span>
+<span class='op'>(c) Ocean</span>
+<span class='op'>(d) Desert</span></p>
+<p><strong>20.</strong> <strong>[Probable]</strong> A fully inverted pyramid of numbers is found in:
+<span class='op'>(a) a grassland</span>
+<span class='op'>(b) a pond</span>
+<span class='op'>(c) a parasite food chain on one tree</span>
+<span class='op'>(d) a desert</span></p>
+<p><strong>21.</strong> <strong>[Probable]</strong> Which ecological pyramid can never be inverted?
+<span class='op'>(a) Numbers</span>
+<span class='op'>(b) Biomass</span>
+<span class='op'>(c) Energy</span>
+<span class='op'>(d) All can be inverted</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>22.</strong> <strong>[PYQ <mark class='y'>2021</mark>]</strong> Why is the energy pyramid always erect? <em>(TPSC GS-I <mark class='y'>2021</mark>; scan p.24)</em> <em>(★ the source book flags this idea as a repeat)</em></p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>23.</strong> <strong>[Probable]</strong> Describe the three ecological pyramids with diagrams. Which one is always upright, and why? <em>(★ syllabus + PYQ theme)</em></p>
+<h2 id="q4">Topic 4 · Population ecology and the Gaia hypothesis</h2>
+<p><em>Syllabus: Week 1 plan: population ecology; PYQs <mark class='y'>2021</mark>, <mark class='y'>2023</mark>.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq2">
+<p><strong>24.</strong> <strong>[PYQ <mark class='y'>2021</mark>]</strong> Out of the following countries which country has the highest population density? <em>(TPSC GS-I <mark class='y'>2021</mark>; scan p.23)</em>
+<span class='op'>(A) Barbados</span>
+<span class='op'>(B) Malta</span>
+<span class='op'>(C) Bahrain</span>
+<span class='op'>(D) Mauritius</span></p>
+<p><strong>25.</strong> <strong>[Probable]</strong> The largest population that an environment can support is called its:
+<span class='op'>(a) biotic potential</span>
+<span class='op'>(b) carrying capacity</span>
+<span class='op'>(c) population density</span>
+<span class='op'>(d) natality</span></p>
+<p><strong>26.</strong> <strong>[Probable]</strong> An urn-shaped age pyramid shows a population that is:
+<span class='op'>(a) growing</span>
+<span class='op'>(b) stable</span>
+<span class='op'>(c) declining</span>
+<span class='op'>(d) migrating</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>27.</strong> <strong>[PYQ <mark class='y'>2023</mark>]</strong> What is Gaia Hypothesis? <em>(TPSC GS-I <mark class='y'>2023</mark>; scan p.26)</em></p>
+<p><strong>28.</strong> <strong>[PYQ <mark class='y'>2023</mark>]</strong> Is human population growth logistic or exponential? Explain. <em>(TPSC GS-I <mark class='y'>2023</mark>; scan p.26)</em></p>
+<p><strong>29.</strong> <strong>[Probable]</strong> J-shaped vs S-shaped population growth.</p>
+<h2 id="q5">Topic 5 · How species live together; key ecology words</h2>
+<p><em>Syllabus: §2 structure and function (biotic interactions, niche, ecotone).</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq2">
+<p><strong>30.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The term that covers both the physical space of an organism and its role in the community is:
+<span class='op'>(a) ecotone</span>
+<span class='op'>(b) ecological niche</span>
+<span class='op'>(c) habitat</span>
+<span class='op'>(d) home range</span></p>
+<p><strong>31.</strong> <strong>[Probable]</strong> An interaction in which neither species gains nor loses is:
+<span class='op'>(a) commensalism</span>
+<span class='op'>(b) amensalism</span>
+<span class='op'>(c) neutralism</span>
+<span class='op'>(d) mutualism</span></p>
+<p><strong>32.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> A lichen is a partnership of:
+<span class='op'>(a) alga and bacterium</span>
+<span class='op'>(b) alga and fungus</span>
+<span class='op'>(c) bacterium and fungus</span>
+<span class='op'>(d) fungus and moss</span></p>
+<p><strong>33.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> A bird that walks with cattle to catch the insects they disturb is the:
+<span class='op'>(a) painted stork</span>
+<span class='op'>(b) cattle egret</span>
+<span class='op'>(c) black-necked crane</span>
+<span class='op'>(d) flamingo</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>34.</strong> <strong>[Probable]</strong> Ecotone vs ecocline. What is the edge effect? <em>(★ syllabus: ecosystems)</em></p>
+<h2 id="q6">Topic 6 · Productivity, decomposition, nutrient cycles and succession</h2>
+<p><em>Syllabus: §2 function of ecosystem.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq2">
+<p><strong>35.</strong> <strong>[Probable]</strong> Which bacterium converts ammonia into nitrite?
+<span class='op'>(a) Nitrobacter</span>
+<span class='op'>(b) Nitrosomonas</span>
+<span class='op'>(c) Rhizobium</span>
+<span class='op'>(d) Pseudomonas</span></p>
+<p><strong>36.</strong> <strong>[Probable]</strong> Which nutrient cycle has no gaseous phase?
+<span class='op'>(a) Carbon</span>
+<span class='op'>(b) Nitrogen</span>
+<span class='op'>(c) Phosphorus</span>
+<span class='op'>(d) Sulphur</span></p>
+<p><strong>37.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Which of these does NOT add carbon dioxide to the air?
+<span class='op'>(a) Respiration</span>
+<span class='op'>(b) Decay of dead matter</span>
+<span class='op'>(c) Volcanic action</span>
+<span class='op'>(d) Photosynthesis</span></p>
+<p><strong>38.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Which of these is used as a biofertiliser?
+<span class='op'>(a) <em>Agaricus</em></span>
+<span class='op'>(b) <em>Nostoc</em></span>
+<span class='op'>(c) <em>Spirogyra</em></span>
+<span class='op'>(d) <em>Penicillium</em></span></p>
+<p><strong>39.</strong> <strong>[Probable]</strong> Nitrogen forms about what share of protein by weight?
+<span class='op'>(a) 6%</span>
+<span class='op'>(b) 16%</span>
+<span class='op'>(c) 26%</span>
+<span class='op'>(d) 78%</span></p>
+<p><strong>40.</strong> <strong>[Probable]</strong> Which cycle is mostly sedimentary but has a gas phase through H₂S and SO₂?
+<span class='op'>(a) Carbon</span>
+<span class='op'>(b) Nitrogen</span>
+<span class='op'>(c) Sulphur</span>
+<span class='op'>(d) Water</span></p>
+<p><strong>41.</strong> <strong>[Probable]</strong> The pioneer species of primary succession on bare rock are:
+<span class='op'>(a) grasses</span>
+<span class='op'>(b) lichens</span>
+<span class='op'>(c) shrubs</span>
+<span class='op'>(d) ferns</span></p>
+<p><strong>42.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Ecosystems in order of decreasing productivity:
+<span class='op'>(a) oceans, lakes, grasslands, mangroves</span>
+<span class='op'>(b) mangroves, oceans, grasslands, lakes</span>
+<span class='op'>(c) mangroves, grasslands, lakes, oceans</span>
+<span class='op'>(d) oceans, mangroves, lakes, grasslands</span></p>
+<p><strong>43.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Marine upwelling zones are very productive because upwelling brings up:
+<span class='op'>(a) decomposers</span>
+<span class='op'>(b) nutrients</span>
+<span class='op'>(c) bottom animals</span>
+<span class='op'>(d) warm water</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>44.</strong> <strong>[Probable]</strong> What is secondary succession? Give a <mark class='g'>Tripura</mark> example. <em>(★ <mark class='g'>Tripura</mark>)</em></p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>45.</strong> <strong>[Probable]</strong> Explain ecological succession on bare rock. How does shifting cultivation (jhum) affect succession in <mark class='g'>Tripura</mark>? <em>(★ <mark class='g'>Tripura</mark>)</em></p>
+<h2 id="q7">Topic 7 · Biomes and water ecosystems (lakes, coral reefs, mangroves)</h2>
+<p><em>Syllabus: §2 Types of ecosystem.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq2">
+<p><strong>46.</strong> <strong>[PYQ <mark class='y'>2021</mark>]</strong> Where the National Coral Reef Research Centre is located? <em>(TPSC GS-I <mark class='y'>2021</mark>; scan p.23)</em>
+<span class='op'>(A) Andaman and Nicobar Islands</span>
+<span class='op'>(B) Kachchh</span>
+<span class='op'>(C) Thoothukudi (Tuticorin)</span>
+<span class='op'>(D) Lakshadweep</span></p>
+<p><strong>47.</strong> <strong>[Probable]</strong> The largest land biome is:
+<span class='op'>(a) Tropical rainforest</span>
+<span class='op'>(b) Savanna</span>
+<span class='op'>(c) Taiga</span>
+<span class='op'>(d) Tundra</span></p>
+<p><strong>48.</strong> <strong>[Probable]</strong> Seeds that sprout while still attached to the parent tree (vivipary) are typical of:
+<span class='op'>(a) mangroves</span>
+<span class='op'>(b) cacti</span>
+<span class='op'>(c) conifers</span>
+<span class='op'>(d) grasses</span></p>
+<p><strong>49.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> In grasslands, trees do not replace grasses mainly because of:
+<span class='op'>(a) insects and fungi</span>
+<span class='op'>(b) too little sunlight</span>
+<span class='op'>(c) shortage of water and fire</span>
+<span class='op'>(d) poor seeds</span></p>
+<p><strong>50.</strong> <strong>[Probable]</strong> The main limiting factors of life in water are:
+<span class='op'>(a) moisture and temperature</span>
+<span class='op'>(b) sunlight and dissolved oxygen</span>
+<span class='op'>(c) soil and rain</span>
+<span class='op'>(d) wind and salt</span></p>
+<p><strong>51.</strong> <strong>[Probable]</strong> Brackish water has a salinity of about:
+<span class='op'>(a) below 5 ppt</span>
+<span class='op'>(b) 5–35 ppt</span>
+<span class='op'>(c) 35–50 ppt</span>
+<span class='op'>(d) above 50 ppt</span></p>
+<p><strong>52.</strong> <strong>[Probable]</strong> The forest type with the lowest productivity is:
+<span class='op'>(a) tropical rainforest</span>
+<span class='op'>(b) temperate deciduous</span>
+<span class='op'>(c) taiga (boreal)</span>
+<span class='op'>(d) monsoon forest</span></p>
+<p><strong>53.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> A cleared tropical rainforest regrows slowly because:
+<span class='op'>(a) its soil is poor in nutrients</span>
+<span class='op'>(b) its seeds cannot sprout</span>
+<span class='op'>(c) its trees grow slowly</span>
+<span class='op'>(d) weeds invade it</span></p>
+<p><strong>54.</strong> <strong>[Probable]</strong> Which corals build reefs?
+<span class='op'>(a) Soft corals</span>
+<span class='op'>(b) Hard (hermatypic) corals</span>
+<span class='op'>(c) Fire corals</span>
+<span class='op'>(d) Sea fans</span></p>
+<p><strong>55.</strong> <strong>[Probable]</strong> India's richest coral reef area is:
+<span class='op'>(a) Gulf of Kachchh</span>
+<span class='op'>(b) Gulf of Mannar</span>
+<span class='op'>(c) Lakshadweep</span>
+<span class='op'>(d) Andaman and Nicobar</span></p>
+<p><strong>56.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Coral reefs are NOT found in:
+<span class='op'>(a) Andaman and Nicobar</span>
+<span class='op'>(b) Gulf of Kachchh</span>
+<span class='op'>(c) Gulf of Mannar</span>
+<span class='op'>(d) Sundarbans</span></p>
+<p><strong>57.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Mangroves act as a safety hedge against tsunamis mainly because:
+<span class='op'>(a) people avoid them</span>
+<span class='op'>(b) they give food</span>
+<span class='op'>(c) they are very tall</span>
+<span class='op'>(d) their spreading roots hold them firm</span></p>
+<p><strong>58.</strong> <strong>[Probable]</strong> The only flowering plants that live in sea water are:
+<span class='op'>(a) seaweeds</span>
+<span class='op'>(b) seagrasses</span>
+<span class='op'>(c) phytoplankton</span>
+<span class='op'>(d) kelps</span></p>
+<p><strong>59.</strong> <strong>[Probable]</strong> India's second-largest mangrove forest is:
+<span class='op'>(a) Pichavaram</span>
+<span class='op'>(b) Bhitarkanika</span>
+<span class='op'>(c) Coringa</span>
+<span class='op'>(d) Gulf of Kachchh</span></p>
+<p><strong>60.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Which is NOT a desert plant adaptation?
+<span class='op'>(a) Waxy leaves</span>
+<span class='op'>(b) Spines instead of leaves</span>
+<span class='op'>(c) Large, thin leaves</span>
+<span class='op'>(d) Fleshy, water-storing stems</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>61.</strong> <strong>[Probable]</strong> Oligotrophic vs eutrophic lake.</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>62.</strong> <strong>[Probable]</strong> What are mangroves? Describe their adaptations and importance, with Indian examples. <em>(★ syllabus: ecosystems + <mark class='g'>Tripura</mark>/NE)</em></p>
+<h2 id="q8">Topic 8 · Biodiversity: levels, measures and value</h2>
+<p><em>Syllabus: §1 Types of biodiversity; genetic, species, ecosystem; importance.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq3">
+<p><strong>63.</strong> <strong>[PYQ <mark class='y'>2019</mark>]</strong> The 8th International Conference on Biodiversity Conservation and Ecosystem Management will be held in : <em>(TPSC GS-I <mark class='y'>2019</mark>; scan p.16)</em>
+<span class='op'>(a) New Delhi</span>
+<span class='op'>(b) Tokyo</span>
+<span class='op'>(c) Paris</span>
+<span class='op'>(d) Geneva</span></p>
+<p><strong>64.</strong> <strong>[PYQ <mark class='y'>2023</mark>]</strong> Which of the following is a potential consequence of biodiversity loss? <em>(TPSC GS-I <mark class='y'>2023</mark>; scan p.25)</em>
+<span class='op'>(A) Increased ecosystem resilience</span>
+<span class='op'>(B) Enhanced ecosystem services</span>
+<span class='op'>(C) Improved air quality</span>
+<span class='op'>(D) Disruption of food chains and ecosystems</span></p>
+<p><strong>65.</strong> <strong>[Probable]</strong> Gamma diversity is the diversity: <em>(★ syllabus: levels of biodiversity)</em>
+<span class='op'>(a) within one community</span>
+<span class='op'>(b) between two communities</span>
+<span class='op'>(c) of a whole region or landscape</span>
+<span class='op'>(d) within one species</span></p>
+<p><strong>66.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Biodiversity is usually greater at:
+<span class='op'>(a) high latitudes and high altitudes</span>
+<span class='op'>(b) low latitudes and low altitudes</span>
+<span class='op'>(c) high latitudes and low altitudes</span>
+<span class='op'>(d) low latitudes and high altitudes</span></p>
+<p><strong>67.</strong> <strong>[Probable]</strong> Pollinators help about what share of wild plants?
+<span class='op'>(a) 30%</span>
+<span class='op'>(b) 50%</span>
+<span class='op'>(c) 70%</span>
+<span class='op'>(d) 90%</span></p>
+<p><strong>68.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> A sharp fall in butterflies would most directly harm:
+<span class='op'>(a) cloud formation</span>
+<span class='op'>(b) pollination of some plants</span>
+<span class='op'>(c) soil salinity</span>
+<span class='op'>(d) ocean acidity</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>69.</strong> <strong>[PYQ <mark class='y'>2019</mark>]</strong> Biological diversity is relatively greater in tropics. Give two reasons. <em>(TPSC GS-I <mark class='y'>2019</mark>; scan p.17)</em></p>
+<p><strong>70.</strong> <strong>[PYQ <mark class='y'>2023</mark>]</strong> Differentiate between Alpha and Beta Diversity. <em>(TPSC GS-I <mark class='y'>2023</mark>; scan p.26)</em></p>
+<p><strong>71.</strong> <strong>[Probable]</strong> Name the three levels of biodiversity, with one example each. <em>(★ syllabus: levels of biodiversity)</em></p>
+<p><strong>72.</strong> <strong>[Probable]</strong> Species richness vs species evenness.</p>
+<p><strong>73.</strong> <strong>[Probable]</strong> What is a gene pool? Why does a large gene pool matter?</p>
+<h2 id="q9">Topic 9 · Hotspots, megadiverse countries and endemic species</h2>
+<p><em>Syllabus: §1 Hot spots; mega diversity countries; endemic species.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq3">
+<p><strong>74.</strong> <strong>[PYQ <mark class='y'>2019</mark>]</strong> How many hotspots of biodiversity have been identified on earth? <em>(TPSC GS-I <mark class='y'>2019</mark>; scan p.16)</em>
+<span class='op'>(a) 23</span>
+<span class='op'>(b) 34</span>
+<span class='op'>(c) 36</span>
+<span class='op'>(d) 42</span></p>
+<p><strong>75.</strong> <strong>[Probable]</strong> The remaining natural habitat of the 36 biodiversity hotspots covers about what share of Earth's land? <em>(★ PYQ theme: hotspots)</em>
+<span class='op'>(a) 2.5%</span>
+<span class='op'>(b) 10%</span>
+<span class='op'>(c) 17.6%</span>
+<span class='op'>(d) 25%</span></p>
+<p><strong>76.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The <mark class='g'>Western Ghats–Sri Lanka</mark> and <mark class='g'>Indo-Burma</mark> were named hotspots because of:
+<span class='op'>(a) species richness, endemism and threat</span>
+<span class='op'>(b) vegetation density, ethno-botany and warmth</span>
+<span class='op'>(c) rainfall, soil and altitude</span>
+<span class='op'>(d) tourism, timber and fisheries</span></p>
+<p><strong>77.</strong> <strong>[Probable]</strong> Which of India's hotspots, covering <mark class='g'>Tripura</mark>, is one of the eight "hottest hotspots"?
+<span class='op'>(a) Himalaya</span>
+<span class='op'>(b) Indo-Burma</span>
+<span class='op'>(c) Sundaland</span>
+<span class='op'>(d) None of these</span></p>
+<p><strong>78.</strong> <strong>[Probable]</strong> Most of India's endemic plant species are in:
+<span class='op'>(a) peninsular India incl. the Western and Eastern Ghats</span>
+<span class='op'>(b) the Eastern Himalaya and North-East</span>
+<span class='op'>(c) the North-West Himalaya</span>
+<span class='op'>(d) the Andaman and Nicobar Islands</span></p>
+<p><strong>79.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The Indian wild ass lives in the:
+<span class='op'>(a) Thar desert</span>
+<span class='op'>(b) Little Rann of Kutch</span>
+<span class='op'>(c) Ladakh plateau</span>
+<span class='op'>(d) Sundarbans</span></p>
+<p><strong>80.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The lion-tailed macaque is found naturally in the:
+<span class='op'>(a) North-East</span>
+<span class='op'>(b) Western Ghats</span>
+<span class='op'>(c) central India</span>
+<span class='op'>(d) Himalaya</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>81.</strong> <strong>[Probable]</strong> What is a biodiversity hotspot? Name India's hotspots. <em>(★ PYQ theme)</em></p>
+<p><strong>82.</strong> <strong>[Probable]</strong> What is a megadiverse country? Is India one?</p>
+<p><strong>83.</strong> <strong>[Probable]</strong> What is an endemic species? Give one example.</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>84.</strong> <strong>[Probable]</strong> Why is <mark class='g'>North-East India</mark> so rich in species? Which biodiversity hotspot covers it? Give examples, including from <mark class='g'>Tripura</mark>. <em>(★ syllabus: hotspots; <mark class='g'>North-East</mark>)</em></p>
+<h2 id="q10">Topic 10 · Threats, IUCN Red List and Red Data Book</h2>
+<p><em>Syllabus: §1 Threats; rare, endangered, threatened species; Red Data Book; §7 <mark class='b'>IUCN</mark>.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq3">
+<p><strong>85.</strong> <strong>[Probable]</strong> A species that survives only in captivity is listed by <mark class='b'>IUCN</mark> as: <em>(★ syllabus: <mark class='b'>IUCN</mark>)</em>
+<span class='op'>(a) EX</span>
+<span class='op'>(b) EW</span>
+<span class='op'>(c) CR</span>
+<span class='op'>(d) DD</span></p>
+<p><strong>86.</strong> <strong>[Probable]</strong> Which category is NOT among "threatened" species in the <mark class='b'>IUCN</mark> Red List?
+<span class='op'>(a) Critically Endangered</span>
+<span class='op'>(b) Endangered</span>
+<span class='op'>(c) Vulnerable</span>
+<span class='op'>(d) Near Threatened</span></p>
+<p><strong>87.</strong> <strong>[Probable]</strong> <mark class='b'>IUCN</mark> published the first Red Data Book in:
+<span class='op'>(a) 1948</span>
+<span class='op'>(b) 1956</span>
+<span class='op'>(c) 1966</span>
+<span class='op'>(d) 1972</span></p>
+<p><strong>88.</strong> <strong>[Probable]</strong> <mark class='b'>IUCN</mark> was founded in <mark class='y'>1948</mark> at:
+<span class='op'>(a) Gland</span>
+<span class='op'>(b) Fontainebleau</span>
+<span class='op'>(c) Geneva</span>
+<span class='op'>(d) Nairobi</span></p>
+<p><strong>89.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The Red Data Book lists:
+<span class='op'>(a) endemic species of hotspots</span>
+<span class='op'>(b) threatened plant and animal species</span>
+<span class='op'>(c) protected sites</span>
+<span class='op'>(d) invasive species</span></p>
+<p><strong>90.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Vultures became rare in India mainly because of:
+<span class='op'>(a) loss of nesting trees</span>
+<span class='op'>(b) a drug given to cattle</span>
+<span class='op'>(c) shortage of carcasses</span>
+<span class='op'>(d) a viral disease</span></p>
+<p><strong>91.</strong> <strong>[Probable]</strong> The safe painkiller for cattle that does not harm vultures is:
+<span class='op'>(a) ketoprofen</span>
+<span class='op'>(b) aceclofenac</span>
+<span class='op'>(c) meloxicam</span>
+<span class='op'>(d) diclofenac</span></p>
+<p><strong>92.</strong> <strong>[Probable]</strong> An Indian example of co-extinction risk is:
+<span class='op'>(a) tiger and deer</span>
+<span class='op'>(b) pygmy hog and pygmy hog-sucking louse</span>
+<span class='op'>(c) fig and fig wasp</span>
+<span class='op'>(d) lion and hyena</span></p>
+<p><strong>93.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Gharials can best be seen in their natural home in the:
+<span class='op'>(a) Bhitarkanika mangroves</span>
+<span class='op'>(b) Chambal river</span>
+<span class='op'>(c) Pulicat lake</span>
+<span class='op'>(d) Deepor Beel</span></p>
+<p><strong>94.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> India's national aquatic animal is the:
+<span class='op'>(a) saltwater crocodile</span>
+<span class='op'>(b) olive ridley turtle</span>
+<span class='op'>(c) Gangetic dolphin</span>
+<span class='op'>(d) gharial</span></p>
+<p><strong>95.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Which is NOT a threat to biodiversity?
+<span class='op'>(a) Global warming</span>
+<span class='op'>(b) Habitat fragmentation</span>
+<span class='op'>(c) Alien species invasion</span>
+<span class='op'>(d) Vegetarianism</span></p>
+<p><strong>96.</strong> <strong>[Probable]</strong> Jerdon's courser was rediscovered in <mark class='y'>1986</mark> in:
+<span class='op'>(a) Assam</span>
+<span class='op'>(b) Andhra Pradesh</span>
+<span class='op'>(c) Gujarat</span>
+<span class='op'>(d) Kerala</span></p>
+<p><strong>97.</strong> <strong>[Probable]</strong> Which primate of <mark class='g'>Tripura</mark> is listed as Endangered?
+<span class='op'>(a) Capped langur</span>
+<span class='op'>(b) Bengal slow loris</span>
+<span class='op'>(c) Rhesus macaque</span>
+<span class='op'>(d) Hanuman langur</span></p>
+<p><strong>98.</strong> <strong>[Probable]</strong> The pesticides linked with honey-bee colony collapse are:
+<span class='op'>(a) DDT</span>
+<span class='op'>(b) neonicotinoids</span>
+<span class='op'>(c) BHC</span>
+<span class='op'>(d) endosulfan</span></p>
+<p><strong>99.</strong> <strong>[Probable]</strong> The giant African snail in India is an example of:
+<span class='op'>(a) an endemic species</span>
+<span class='op'>(b) an invasive alien species</span>
+<span class='op'>(c) a keystone species</span>
+<span class='op'>(d) a flagship species</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>100.</strong> <strong>[Probable]</strong> What is a Red Data Book?</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>101.</strong> <strong>[PYQ <mark class='y'>2019</mark>]</strong> Differentiate between endangered and threatened species. <em>(TPSC GS-I <mark class='y'>2019</mark>; scan p.17)</em></p>
+<p><strong>102.</strong> <strong>[PYQ <mark class='y'>2023</mark>]</strong> Give a brief account of the impact of global climate change on biodiversity. <em>(TPSC GS-I <mark class='y'>2023</mark>; scan p.26)</em> <em>(★ climate links appear in every year's paper)</em></p>
+<p><strong>103.</strong> <strong>[Probable]</strong> What are invasive alien species? How do they harm biodiversity? Give Indian examples. <em>(★ syllabus: threats)</em></p>
+<h2 id="q11">Topic 11 · Conservation: in-situ, ex-situ, protected areas and species projects</h2>
+<p><em>Syllabus: §1 In-situ and ex-situ conservation; §7 MAB.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq4">
+<p><strong>104.</strong> <strong>[Probable]</strong> Which of these <mark class='g'>North-East</mark> biosphere reserves is on <mark class='b'>UNESCO</mark>'s list? <em>(★ <mark class='g'>North-East</mark>)</em>
+<span class='op'>(a) Manas</span>
+<span class='op'>(b) Dibru-Saikhowa</span>
+<span class='op'>(c) Nokrek</span>
+<span class='op'>(d) Dehang-Debang</span></p>
+<p><strong>105.</strong> <strong>[Probable]</strong> The largest national park of India is:
+<span class='op'>(a) Gir</span>
+<span class='op'>(b) Hemis</span>
+<span class='op'>(c) Kaziranga</span>
+<span class='op'>(d) Jim Corbett</span></p>
+<p><strong>106.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Which is NOT an in-situ way of conserving plants?
+<span class='op'>(a) Biosphere reserve</span>
+<span class='op'>(b) Botanical garden</span>
+<span class='op'>(c) National park</span>
+<span class='op'>(d) Wildlife sanctuary</span></p>
+<p><strong>107.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> In which protected area are local people not allowed to collect and use biomass?
+<span class='op'>(a) Biosphere reserve</span>
+<span class='op'>(b) National park</span>
+<span class='op'>(c) Ramsar wetland</span>
+<span class='op'>(d) Wildlife sanctuary</span></p>
+<p><strong>108.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The best way to conserve biodiversity together with traditional human life is:
+<span class='op'>(a) biosphere reserves</span>
+<span class='op'>(b) botanical gardens</span>
+<span class='op'>(c) national parks</span>
+<span class='op'>(d) wildlife sanctuaries</span></p>
+<p><strong>109.</strong> <strong>[Probable]</strong> India's oldest zoo is:
+<span class='op'>(a) Alipore Zoo</span>
+<span class='op'>(b) Marble Palace Zoo, Kolkata</span>
+<span class='op'>(c) Mysore Zoo</span>
+<span class='op'>(d) Nehru Zoological Park</span></p>
+<p><strong>110.</strong> <strong>[Probable]</strong> Under the <mark class='b'>Central Zoo Authority</mark>'s definition, a "zoo" includes:
+<span class='op'>(a) only government zoos</span>
+<span class='op'>(b) a circus and rescue centres</span>
+<span class='op'>(c) licensed animal dealers</span>
+<span class='op'>(d) only fixed places</span></p>
+<p><strong>111.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> <mark class='g'>Nokrek</mark> Biosphere Reserve lies in the:
+<span class='op'>(a) Garo Hills</span>
+<span class='op'>(b) Barail Range</span>
+<span class='op'>(c) Dafla Hills</span>
+<span class='op'>(d) Naga Hills</span></p>
+<p><strong>112.</strong> <strong>[Probable]</strong> Tigers in India are now counted mainly by:
+<span class='op'>(a) pugmarks</span>
+<span class='op'>(b) camera traps and DNA from scats</span>
+<span class='op'>(c) aerial survey</span>
+<span class='op'>(d) hunters' reports</span></p>
+<p><strong>113.</strong> <strong>[Probable]</strong> India's National Heritage Animal is the:
+<span class='op'>(a) tiger</span>
+<span class='op'>(b) elephant</span>
+<span class='op'>(c) Gangetic dolphin</span>
+<span class='op'>(d) peacock</span></p>
+<p><strong>114.</strong> <strong>[Probable]</strong> Which sea turtle does NOT nest on India's coasts?
+<span class='op'>(a) Olive ridley</span>
+<span class='op'>(b) Loggerhead</span>
+<span class='op'>(c) Kemp's ridley</span>
+<span class='op'>(d) Hawksbill</span></p>
+<p><strong>115.</strong> <strong>[Probable]</strong> The Chipko protest of 26 March <mark class='y'>1974</mark> took place in the village of:
+<span class='op'>(a) Khejarli</span>
+<span class='op'>(b) Reni</span>
+<span class='op'>(c) Salkani</span>
+<span class='op'>(d) Tehri</span></p>
+<p><strong>116.</strong> <strong>[Probable]</strong> The Appiko movement took place in:
+<span class='op'>(a) Uttarakhand</span>
+<span class='op'>(b) Karnataka</span>
+<span class='op'>(c) Rajasthan</span>
+<span class='op'>(d) Kerala</span></p>
+<p><strong>117.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Eco-sensitive zones are notified under the:
+<span class='op'>(a) Wildlife (Protection) Act 1972</span>
+<span class='op'>(b) Environment (Protection) Act 1986</span>
+<span class='op'>(c) Forest (Conservation) Act 1980</span>
+<span class='op'>(d) Biological Diversity Act 2002</span></p>
+<p><strong>118.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Which of these is NOT a tiger reserve?
+<span class='op'>(a) Bandipur</span>
+<span class='op'>(b) Manas</span>
+<span class='op'>(c) Sundarbans</span>
+<span class='op'>(d) Bhitarkanika</span></p>
+<p><strong>119.</strong> <strong>[Probable]</strong> <mark class='g'>Manipur</mark>'s sacred bamboo groves are called:
+<span class='op'>(a) orans</span>
+<span class='op'>(b) gamkhap and mauhak</span>
+<span class='op'>(c) devrai</span>
+<span class='op'>(d) kavu</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>120.</strong> <strong>[Probable]</strong> In-situ vs ex-situ conservation, with one example each.</p>
+<p><strong>121.</strong> <strong>[Probable]</strong> What is a Biodiversity Heritage Site? Name the first one in India.</p>
+<p><strong>122.</strong> <strong>[Probable]</strong> What are the zones of a biosphere reserve?</p>
+<p><strong>123.</strong> <strong>[Probable]</strong> What is a Marine Protected Area? Name India's first marine national park.</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>124.</strong> <strong>[Probable]</strong> Describe the structure of a tiger reserve and the role of the <mark class='b'>NTCA</mark>. <em>(★ syllabus: in-situ conservation, Wildlife Act)</em></p>
+<h2 id="q12">Topic 12 · Tripura: protected areas, forests and Rudrasagar</h2>
+<p><em>Syllabus: Week 1 plan: <mark class='g'>Tripura</mark> sanctuaries and <mark class='g'>Rudrasagar</mark>.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq4">
+<p><strong>125.</strong> <strong>[Probable]</strong> <mark class='g'>Rudrasagar Lake</mark> became a <mark class='g'>Ramsar</mark> site in: <em>(★ <mark class='g'>Tripura</mark>)</em>
+<span class='op'>(a) 2002</span>
+<span class='op'>(b) 2005</span>
+<span class='op'>(c) 2012</span>
+<span class='op'>(d) 2019</span></p>
+<p><strong>126.</strong> <strong>[Probable]</strong> The largest wildlife sanctuary of <mark class='g'>Tripura</mark> is: <em>(★ <mark class='g'>Tripura</mark>)</em>
+<span class='op'>(a) Sepahijala</span>
+<span class='op'>(b) Trishna</span>
+<span class='op'>(c) Gumti</span>
+<span class='op'>(d) Rowa</span></p>
+<p><strong>127.</strong> <strong>[Probable]</strong> <mark class='g'>Tripura</mark>'s state animal is:
+<span class='op'>(a) Hoolock gibbon</span>
+<span class='op'>(b) Clouded leopard</span>
+<span class='op'>(c) Phayre's langur</span>
+<span class='op'>(d) Gaur</span></p>
+<p><strong>128.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> <mark class='g'>Gumti</mark> Wildlife Sanctuary is in:
+<span class='op'>(a) Sikkim</span>
+<span class='op'>(b) Mizoram</span>
+<span class='op'>(c) Tripura</span>
+<span class='op'>(d) Meghalaya</span></p>
+<p><strong>129.</strong> <strong>[Probable]</strong> The <mark class='p'>Wetlands Rules</mark> <mark class='y'>2017</mark> replaced the Central Wetlands Regulatory Authority with the:
+<span class='op'>(a) National Wetlands Committee</span>
+<span class='op'>(b) National Green Tribunal</span>
+<span class='op'>(c) National Biodiversity Authority</span>
+<span class='op'>(d) CPCB</span></p>
+<p><strong>130.</strong> <strong>[Probable]</strong> "Forest cover" means land of more than ___ with tree canopy above <mark class='y'>10%</mark>:
+<span class='op'>(a) 0.5 ha</span>
+<span class='op'>(b) 1 ha</span>
+<span class='op'>(c) 5 ha</span>
+<span class='op'>(d) 10 ha</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>131.</strong> <strong>[Probable]</strong> Why is <mark class='g'>Rudrasagar Lake</mark> important? <em>(★ <mark class='g'>Tripura</mark>)</em></p>
+<p><strong>132.</strong> <strong>[Probable]</strong> What is a wetland under the <mark class='p'>Wetlands Rules</mark> <mark class='y'>2017</mark>? Who looks after wetlands in a state? <em>(★ <mark class='g'>Tripura</mark>: <mark class='g'>Rudrasagar</mark>)</em></p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>133.</strong> <strong>[Probable]</strong> What threatens <mark class='g'>Rudrasagar Lake</mark>? Suggest conservation measures. <em>(★ <mark class='g'>Tripura</mark>)</em></p>
+<p><strong>134.</strong> <strong>[Probable]</strong> What does ISFR <mark class='y'>2023</mark> say about forest cover in the <mark class='g'>North-East</mark> and <mark class='g'>Tripura</mark>? <em>(<mark class='g'>Tripura</mark>)</em></p>
+<h2 id="q13">Topic 13 · Constitution and the Wildlife (Protection) Act 1972</h2>
+<p><em>Syllabus: §6 Environmental Protection Acts: Wildlife.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq5">
+<p><strong>135.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> A tortoise placed in <mark class='p'>Schedule I</mark> of the Wildlife Act gets:
+<span class='op'>(a) the same protection as the tiger</span>
+<span class='op'>(b) captive care only</span>
+<span class='op'>(c) the "endemic" label</span>
+<span class='op'>(d) no protection outside parks</span></p>
+<p><strong>136.</strong> <strong>[Probable]</strong> The <mark class='p'>Wildlife (Protection) Act 1972</mark> was passed under Article:
+<span class='op'>(a) 48A</span>
+<span class='op'>(b) 51A(g)</span>
+<span class='op'>(c) 252</span>
+<span class='op'>(d) 253</span></p>
+<p><strong>137.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The <mark class='b'>National Tiger Conservation Authority</mark> is a:
+<span class='op'>(a) non-governmental body</span>
+<span class='op'>(b) statutory body</span>
+<span class='op'>(c) UN body</span>
+<span class='op'>(d) state committee</span></p>
+<p><strong>138.</strong> <strong>[Probable]</strong> India's first National Wildlife Action Plan was adopted in:
+<span class='op'>(a) 1972</span>
+<span class='op'>(b) 1983</span>
+<span class='op'>(c) 2002</span>
+<span class='op'>(d) 2017</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>139.</strong> <strong>[Probable]</strong> Name three bodies under the <mark class='p'>Wildlife (Protection) Act 1972</mark> and who chairs each. <em>(★ syllabus: Wildlife Act)</em></p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>140.</strong> <strong>[Probable]</strong> Describe the protected-area network under the <mark class='p'>Wildlife (Protection) Act 1972</mark>.</p>
+<h2 id="q14">Topic 14 · Forest laws and the Forest Rights Act 2006</h2>
+<p><em>Syllabus: §6 Environmental Protection Acts: Forest.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq5">
+<p><strong>141.</strong> <strong>[Probable]</strong> The first community in India to receive habitat rights under the <mark class='p'>Forest Rights Act</mark> was: <em>(★ syllabus: Forest Acts)</em>
+<span class='op'>(a) Gonds</span>
+<span class='op'>(b) Baigas</span>
+<span class='op'>(c) Bhils</span>
+<span class='op'>(d) Santhals</span></p>
+<p><strong>142.</strong> <strong>[Probable]</strong> Under the <mark class='p'>Forest Rights Act 2006</mark>, individual land rights are limited to:
+<span class='op'>(a) 2 ha</span>
+<span class='op'>(b) 4 ha</span>
+<span class='op'>(c) 5 ha</span>
+<span class='op'>(d) 10 ha</span></p>
+<p><strong>143.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> Under the <mark class='p'>Forest Rights Act 2006</mark>, the process of deciding forest rights is started by the:
+<span class='op'>(a) State Forest Department</span>
+<span class='op'>(b) District Collector</span>
+<span class='op'>(c) Tahsildar</span>
+<span class='op'>(d) Gram Sabha</span></p>
+<p><strong>144.</strong> <strong>[Probable]</strong> Under the <mark class='p'>Compensatory Afforestation Fund Act 2016</mark>, the states get:
+<span class='op'>(a) 10%</span>
+<span class='op'>(b) 50%</span>
+<span class='op'>(c) 60%</span>
+<span class='op'>(d) 90% of the money</span></p>
+<p><strong>145.</strong> <strong>[Probable]</strong> Which is NOT one of the "5 F's" of social forestry?
+<span class='op'>(a) Food</span>
+<span class='op'>(b) Fodder</span>
+<span class='op'>(c) Fibre</span>
+<span class='op'>(d) Fish</span></p>
+<p><strong>146.</strong> <strong>[Probable]</strong> Planting trees along roads, canals and railway lines is called:
+<span class='op'>(a) farm forestry</span>
+<span class='op'>(b) extension forestry</span>
+<span class='op'>(c) agroforestry</span>
+<span class='op'>(d) recreational forestry</span></p>
+<p><strong>147.</strong> <strong>[Probable]</strong> Under the <mark class='p'>Forest Rights Act</mark>, land title for a married couple is given:
+<span class='op'>(a) to the husband only</span>
+<span class='op'>(b) in the joint names of both spouses</span>
+<span class='op'>(c) to the eldest son</span>
+<span class='op'>(d) to the Gram Sabha</span></p>
+<p><strong>148.</strong> <strong>[Probable]</strong> "Afforestation" means:
+<span class='op'>(a) replanting a forest that was cut</span>
+<span class='op'>(b) planting a forest where there was none</span>
+<span class='op'>(c) cutting a forest</span>
+<span class='op'>(d) protecting a sacred grove</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>149.</strong> <strong>[Probable]</strong> Reserved forest vs protected forest under the <mark class='p'>Indian Forest Act 1927</mark>. <em>(★ syllabus: Forest Acts)</em></p>
+<p><strong>150.</strong> <strong>[Probable]</strong> What did the <mark class='y'>2023</mark> amendment change in the <mark class='p'>Forest (Conservation) Act 1980</mark>? <em>(★ syllabus: Forest Acts)</em></p>
+<p><strong>151.</strong> <strong>[Probable]</strong> For which four actions does a State need prior Central approval under the <mark class='p'>Forest (Conservation) Act 1980</mark>? <em>(★ syllabus: Forest Acts)</em></p>
+<p><strong>152.</strong> <strong>[Probable]</strong> What is the target of the <mark class='p'>National Forest Policy</mark> <mark class='y'>1988</mark>? What is <mark class='p'>Joint Forest Management</mark>?</p>
+<p><strong>153.</strong> <strong>[Probable]</strong> What does the <mark class='p'>Compensatory Afforestation Fund Act 2016</mark> do?</p>
+<p><strong>154.</strong> <strong>[Probable]</strong> What is "minor forest produce" under the <mark class='p'>Forest Rights Act 2006</mark>? Give four examples.</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>155.</strong> <strong>[Probable]</strong> What are the main provisions of the <mark class='p'>Forest Rights Act 2006</mark>? How does it help the tribal people of <mark class='g'>Tripura</mark>? <em>(★ <mark class='g'>Tripura</mark>)</em></p>
+<p><strong>156.</strong> <strong>[Probable]</strong> Explain the classes of forest under the <mark class='p'>Indian Forest Act 1927</mark> and the main changes made in <mark class='y'>2023</mark> to the <mark class='p'>Forest (Conservation) Act 1980</mark>. <em>(★ syllabus: Forest Acts)</em></p>
+<h2 id="q15">Topic 15 · Biological Diversity Act 2002</h2>
+<p><em>Syllabus: §6 Environmental Protection Acts: Bio-Diversity.</em></p>
+<h3>A. Objective questions (1 mark each)</h3>
+<div class="mq5">
+<p><strong>157.</strong> <strong>[Probable]</strong> An appeal against an order of the <mark class='b'>National Biodiversity Authority</mark> lies to: <em>(★ syllabus: <mark class='p'>BD Act</mark>)</em>
+<span class='op'>(a) the High Court</span>
+<span class='op'>(b) the Supreme Court</span>
+<span class='op'>(c) the National Green Tribunal</span>
+<span class='op'>(d) MoEFCC</span></p>
+<p><strong>158.</strong> <strong>[Probable]</strong> The <mark class='b'>National Biodiversity Authority</mark> is located in:
+<span class='op'>(a) New Delhi</span>
+<span class='op'>(b) Dehradun</span>
+<span class='op'>(c) Chennai</span>
+<span class='op'>(d) Kolkata</span></p>
+<p><strong>159.</strong> <strong>[Probable]</strong> <em>(UPSC-based)</em> The <mark class='b'>National Biodiversity Authority</mark> helps Indian agriculture mainly by:
+<span class='op'>(a) checking biopiracy, as patents on Indian bio-resources need its approval</span>
+<span class='op'>(b) running GM crop trials</span>
+<span class='op'>(c) fixing crop prices</span>
+<span class='op'>(d) giving seeds to farmers</span></p>
+</div>
+<h3>B. Very short questions (2 marks each)</h3>
+<p><strong>160.</strong> <strong>[Probable]</strong> What are "biological resources" under the <mark class='p'>Biological Diversity Act 2002</mark>? What is left out? <em>(★ syllabus: <mark class='p'>BD Act</mark>)</em></p>
+<p><strong>161.</strong> <strong>[Probable]</strong> Name the three tiers under the <mark class='p'>Biological Diversity Act 2002</mark>.</p>
+<h3>C. Short questions (5 marks each)</h3>
+<p><strong>162.</strong> <strong>[Probable]</strong> Describe the three-tier structure of the <mark class='p'>Biological Diversity Act 2002</mark>, and the role of the <mark class='b'>BMC</mark>.</p>
+</div>
+<div class='key'></div>
+<div class="qcols">
+<h2 id="q16">Practice test · 25 marks, 45 minutes</h2>
+<p><em>Follow the real pattern. Write the 2-mark answers in 40–50 words and the 5-mark answers in about 60–65 words of compact bullets.</em></p>
+<p><strong>Q1. Attempt any five out of six (1 × 5 = 5).</strong>
+<span class='qi'>(i) The 10% law of energy flow was given by:</span>
+<span class='op'>(a) Tansley</span>
+<span class='op'>(b) Lindeman</span>
+<span class='op'>(c) Elton</span>
+<span class='op'>(d) Odum</span>
+<span class='qi'>(ii) Pneumatophores are found in:</span>
+<span class='op'>(a) Desert plants</span>
+<span class='op'>(b) Mangroves</span>
+<span class='op'>(c) Tundra mosses</span>
+<span class='op'>(d) Grasses</span>
+<span class='qi'>(iii) Which pair is mutualism?</span>
+<span class='op'>(a) Dodder–host</span>
+<span class='op'>(b) Alga–fungus in a lichen</span>
+<span class='op'>(c) Penicillium–bacteria</span>
+<span class='op'>(d) Tiger–deer</span>
+<span class='qi'>(iv) Cold Desert became India's 13th UNESCO biosphere reserve in:</span>
+<span class='op'>(a) 2021</span>
+<span class='op'>(b) 2023</span>
+<span class='op'>(c) 2025</span>
+<span class='op'>(d) 2026</span>
+<span class='qi'>(v) Clouded Leopard National Park is in:</span>
+<span class='op'>(a) Mizoram</span>
+<span class='op'>(b) Tripura</span>
+<span class='op'>(c) Meghalaya</span>
+<span class='op'>(d) Assam</span>
+<span class='qi'>(vi) "Threatened" in the IUCN Red List means:</span>
+<span class='op'>(a) CR only</span>
+<span class='op'>(b) CR + EN</span>
+<span class='op'>(c) CR + EN + VU</span>
+<span class='op'>(d) EN + VU + NT</span></p>
+<p><strong>Q2. Attempt any five out of six (2 × 5 = 10).</strong>
+<span class='qi'>(i) What is carrying capacity?</span>
+<span class='qi'>(ii) Habitat vs niche.</span>
+<span class='qi'>(iii) What is the edge effect?</span>
+<span class='qi'>(iv) Why are the tropics richer in biodiversity? Give two reasons.</span>
+<span class='qi'>(v) Name the five processes of decomposition.</span>
+<span class='qi'>(vi) Name four major kinds of rights recognised under the Forest Rights Act 2006.</span></p>
+<p><strong>Q3. Attempt any two out of three (5 × 2 = 10).</strong>
+<span class='qi'>(i) Explain the nitrogen cycle with a diagram.</span>
+<span class='qi'>(ii) What are the threats to biodiversity? Explain with examples from Tripura.</span>
+<span class='qi'>(iii) Differentiate between a national park and a wildlife sanctuary, and describe the zones of a biosphere reserve.</span></p>
+</div>
+<div class='key'></div>
+<div class="qcols">
+<h1>Answer key (look only after attempting)</h1>
+<p><em>How to use this key:</em> 2-mark keys are model answers of about 40–50 words. 5-mark keys give a model answer in compact bullets (about 60–65 words, the length used in this course) with a suggested split of marks. These are practice rubrics: no official TPSC answer key was available.</p>
+<h3>Topic 1 · Ecosystem: meaning, structure, function and types</h3>
+<ul>
+<li><strong>1.</strong> (d) Solar energy.</li>
+<li><strong>2.</strong> (b) <mark class='b'>Tansley</mark> (<mark class='y'>1935</mark>).</li>
+<li><strong>3.</strong> (c) a community of organisms together with the environment in which they live.</li>
+<li><strong>4.</strong> (b) fungi and bacteria.</li>
+<li><strong>5.</strong> (b) phagotrophs.</li>
+<li><strong>6.</strong> Scavengers eat the soft tissue of dead animals (vultures, jackals). Detritivores eat pieces of dead matter (earthworms, millipedes, termites). Saprotrophs absorb food from what remains by giving out enzymes (bacteria, fungi). All three return nutrients to the soil.</li>
+<li><strong>7.</strong> <em>Marks: structure 2, functions 2, diagram 1.</em><ul>
+<li>Ecosystem = functional unit of nature; living and non-living parts interact (<mark class='b'>Tansley</mark>, <mark class='y'>1935</mark>).</li>
+<li>Abiotic: sunlight, temperature, water, soil, air, minerals.</li>
+<li>Biotic: producers (green plants), consumers (herbivores, carnivores, omnivores), decomposers (bacteria, fungi).</li>
+<li>Functions: one-way energy flow, nutrient cycling, productivity, decomposition, succession.</li>
+<li>Driving force: solar energy.</li>
+<li>Diagram: sun → plants → animals → decomposers → soil nutrients (Figure 1.1).</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 2 · Food chain, food web and energy flow</h3>
+<ul>
+<li><strong>8.</strong> (c) Aquatic. (On land, more energy flows through the detritus food chain.)</li>
+<li><strong>9.</strong> (a) diatoms → crustaceans → herrings.</li>
+<li><strong>10.</strong> (c) nourishment.</li>
+<li><strong>11.</strong> (b) one-way (unidirectional).</li>
+<li><strong>12.</strong> (b) 100 J — 10,000 → 1,000 → 100.</li>
+<li><strong>13.</strong> (b) GPP − R.</li>
+<li><strong>14.</strong> A grazing food chain starts with living green plants: grass → grasshopper → frog → snake. A detritus food chain starts with dead organic matter such as fallen leaves: dead leaves → earthworm → bird. Decomposers in the detritus chain return nutrients to the soil, and both chains link up in the food web.</li>
+<li><strong>15.</strong> A food web is many food chains joined together, because most animals eat more than one kind of food (a frog eats many insects; a snake eats frogs and rats). It is more stable: if one prey disappears, the hunter can switch to another food, so the system usually keeps working.</li>
+<li><strong>16.</strong> Only about <mark class='y'>10%</mark> of the energy passes from one level to the next. The rest is used in respiration and lost as heat, or stays in waste and dead matter that goes to decomposers. After 4–5 levels too little energy is left to support another level of animals.</li>
+<li><strong>17.</strong> <em>Marks: flow steps 2, <mark class='y'>10%</mark> law 2, reason 1.</em><ul>
+<li>Sun → producers (photosynthesis) → herbivores → carnivores; decomposers take dead matter.</li>
+<li><mark class='y'>10%</mark> law (<mark class='b'>Lindeman</mark>, <mark class='y'>1942</mark>): about <mark class='y'>10%</mark> passes to the next level (10,000 → 1,000 → 100 → 10 J).</li>
+<li>The other ~<mark class='y'>90%</mark> is mostly used in respiration and lost as heat; some goes to decomposers.</li>
+<li>Unidirectional: heat cannot be reused by plants, so energy never returns to the sun or producers.</li>
+<li>Nutrients cycle; energy does not.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 3 · Ecological pyramids</h3>
+<ul>
+<li><strong>18.</strong> (a) Pyramid of number.</li>
+<li><strong>19.</strong> (c) Ocean.</li>
+<li><strong>20.</strong> (c) a parasite food chain on one tree — tree → birds → parasites → hyperparasites.</li>
+<li><strong>21.</strong> (c) Energy.</li>
+<li><strong>22.</strong> Energy flows one way: sun → producers → consumers. At each level only about <mark class='y'>10%</mark> passes on. The other <mark class='y'>90%</mark> is used in respiration and lost as heat (second law of thermodynamics) or left in waste for decomposers. So each higher level has less energy, and the energy pyramid is never inverted.</li>
+<li><strong>23.</strong> <em>Marks: three pyramids 3, diagram 1, reason 1.</em><ul>
+<li>Numbers: count per level; can be spindle-shaped (1 tree → many insects → birds → 1 hawk).</li>
+<li>Biomass: living mass per level; can be inverted in the ocean (phytoplankton less than zooplankton and fish).</li>
+<li>Energy: 10,000 → 1,000 → 100 → 10 J; always upright.</li>
+<li>Why upright: only ~<mark class='y'>10%</mark> passes on; most of the rest is lost as heat, so energy never increases upward.</li>
+<li>Diagram: three pyramids side by side (Figure 1.4).</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 4 · Population ecology and the Gaia hypothesis</h3>
+<ul>
+<li><strong>24.</strong> (C) Bahrain — about 2,000 people per km² (<mark class='b'>World Bank</mark> <mark class='y'>2024</mark>); Malta is second.</li>
+<li><strong>25.</strong> (b) carrying capacity (K).</li>
+<li><strong>26.</strong> (c) declining (expanding = triangle; stable = bell).</li>
+<li><strong>27.</strong> <mark class='b'>James Lovelock</mark> (with <mark class='b'>Lynn Margulis</mark>) proposed it in the <mark class='y'>1970</mark>s. It says Earth behaves like one self-regulating living system: living things and their surroundings together keep conditions fit for life, such as oxygen near <mark class='y'>21%</mark> and steady ocean salinity and temperature. It encourages a whole-Earth view of the environment.</li>
+<li><strong>28.</strong> For two centuries human growth was close to exponential, as medicine, food and technology raised the carrying capacity. Now birth rates are falling: India's TFR is 2.0, below the replacement level of 2.1 (NFHS-5). The UN expects a peak of about <mark class='y'>10.3 billion</mark> in the mid-2080s. So growth is slowing and bending towards an S-shape (logistic), though no fixed limit is proven.</li>
+<li><strong>29.</strong> J-curve (exponential): resources are unlimited, numbers grow by the same percentage every year, so each year adds more than the last. S-curve (logistic): resources are limited, growth slows and levels off at K, the carrying capacity — the largest population the environment can support. The S-curve is the more realistic model.</li>
+</ul>
+<h3>Topic 5 · How species live together; key ecology words</h3>
+<ul>
+<li><strong>30.</strong> (b) ecological niche.</li>
+<li><strong>31.</strong> (c) neutralism.</li>
+<li><strong>32.</strong> (b) alga and fungus.</li>
+<li><strong>33.</strong> (b) cattle egret — commensalism.</li>
+<li><strong>34.</strong> An ecotone is the border zone where two ecosystems meet, with a distinct boundary — a "zone of tension", e.g. a mangrove between land and sea. An ecocline is a gradual change in conditions and species with no sharp boundary, e.g. vegetation changing up a slope. Edge effect: ecotones often hold more species and higher numbers than either side; species living mainly there are edge species.</li>
+</ul>
+<h3>Topic 6 · Productivity, decomposition, nutrient cycles and succession</h3>
+<ul>
+<li><strong>35.</strong> (b) Nitrosomonas.</li>
+<li><strong>36.</strong> (c) Phosphorus.</li>
+<li><strong>37.</strong> (d) photosynthesis removes CO₂.</li>
+<li><strong>38.</strong> (b) <em>Nostoc</em> — cyanobacterium.</li>
+<li><strong>39.</strong> (b) <mark class='y'>16%</mark>.</li>
+<li><strong>40.</strong> (c) Sulphur.</li>
+<li><strong>41.</strong> (b) lichens.</li>
+<li><strong>42.</strong> (c) mangroves, grasslands, lakes, oceans.</li>
+<li><strong>43.</strong> (b) nutrients.</li>
+<li><strong>44.</strong> Secondary succession happens where living things were removed but the soil remains, as after a fire or on a cleared jhum plot. It is faster than primary succession (decades, not centuries). In <mark class='g'>Tripura</mark>, bamboo and then secondary forest regrow on old jhum plots; a short jhum cycle stops this before the forest stage.</li>
+<li><strong>45.</strong> <em>Marks: stages 3, <mark class='g'>Tripura</mark> jhum 2.</em><ul>
+<li>Succession: slow, predictable change until a stable climax community forms.</li>
+<li>Bare rock (primary, xerarch): lichens (pioneers) → mosses → herbs and shrubs → forest (climax).</li>
+<li>Soil depth, species, biomass and stability increase (simple model).</li>
+<li>Jhum plots: secondary succession — bamboo first, then secondary forest.</li>
+<li>Short jhum cycle: land cleared again before the forest returns; soil erosion and forest loss.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 7 · Biomes and water ecosystems (lakes, coral reefs, mangroves)</h3>
+<ul>
+<li><strong>46.</strong> (A) <mark class='g'>Andaman and Nicobar</mark> Islands — the <mark class='b'>ZSI</mark>'s National Coral Reef Research Institute.</li>
+<li><strong>47.</strong> (c) Taiga.</li>
+<li><strong>48.</strong> (a) Mangroves.</li>
+<li><strong>49.</strong> (c) shortage of water and fire.</li>
+<li><strong>50.</strong> (b) sunlight and dissolved oxygen.</li>
+<li><strong>51.</strong> (b) 5–<mark class='y'>35 ppt</mark>.</li>
+<li><strong>52.</strong> (c) taiga (boreal).</li>
+<li><strong>53.</strong> (a) its soil is poor in nutrients — nutrients sit in litter, soil poor.</li>
+<li><strong>54.</strong> (b) Hard (hermatypic) corals.</li>
+<li><strong>55.</strong> (d) <mark class='g'>Andaman and Nicobar</mark>.</li>
+<li><strong>56.</strong> (d) <mark class='g'>Sundarbans</mark>.</li>
+<li><strong>57.</strong> (d) their spreading roots hold them firm.</li>
+<li><strong>58.</strong> (b) seagrasses.</li>
+<li><strong>59.</strong> (b) <mark class='g'>Bhitarkanika</mark>.</li>
+<li><strong>60.</strong> (c) Large, thin leaves.</li>
+<li><strong>61.</strong> An oligotrophic lake is clear, poor in nutrients and rich in oxygen, like many mountain lakes. A eutrophic lake is green, rich in nutrients and short of oxygen in its deep water. Nutrients from sewage and farm fertilisers speed up eutrophication and cause algal blooms.</li>
+<li><strong>62.</strong> <em>Marks: meaning 1, adaptations 1.5, importance 1.5, Indian examples 1.</em><ul>
+<li>Mangroves: salt-tolerant trees of tidal mud, mostly between <mark class='y'>25°N</mark> and <mark class='y'>25°S</mark>.</li>
+<li>Adaptations: breathing roots (pneumatophores, <em>Avicennia</em>); prop and stilt roots (<em>Rhizophora</em>); fleshy leaves; vivipary.</li>
+<li>Importance: shield coasts from cyclones and tsunamis; filter water; store much carbon; fish nurseries; livelihoods.</li>
+<li>India: about <mark class='y'>4,992 km²</mark> (<mark class='y'>0.15%</mark>, ISFR <mark class='y'>2023</mark>); <mark class='g'>West Bengal</mark> &gt; Gujarat &gt; A&N; <mark class='g'>Sundarbans</mark> (tiger), <mark class='g'>Bhitarkanika</mark> (crocodile).</li>
+<li>Action: <mark class='p'>MISHTI</mark> (<mark class='y'>2023</mark>); CRZ protection.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 8 · Biodiversity: levels, measures and value</h3>
+<ul>
+<li><strong>63.</strong> (b) Tokyo — <em>caution:</em> this was a private commercial conference series, and no official TPSC key has been seen. Tokyo is the best-supported answer (the organiser listed 11–12 Nov <mark class='y'>2019</mark>, Tokyo). Low revision value.</li>
+<li><strong>64.</strong> (D) Disruption of food chains and ecosystems.</li>
+<li><strong>65.</strong> (c) Of a whole region or landscape (<mark class='b'>Whittaker</mark>).</li>
+<li><strong>66.</strong> (b) low latitudes and low altitudes.</li>
+<li><strong>67.</strong> (d) <mark class='y'>90%</mark>.</li>
+<li><strong>68.</strong> (b) pollination of some plants.</li>
+<li><strong>69.</strong> Any two: (1) The tropics escaped the ice sheets of the ice ages, so species had a long, undisturbed time to evolve. (2) The climate is warm and stable, with little seasonal change, so species can specialise in narrow niches. (3) More solar energy gives high productivity.</li>
+<li><strong>70.</strong> Alpha diversity is the number of species <em>within</em> one community, such as one forest patch. Beta diversity measures how much the species <em>change between</em> two communities, such as from a forest to a grassland or up a hill slope. Alpha is a count in one place; beta compares places (terms by <mark class='b'>R.H. Whittaker</mark>).</li>
+<li><strong>71.</strong> (1) Genetic diversity — variation within one species, for example the many varieties of rice. (2) Species diversity — the number of different species, for example tiger, elephant and orchid. (3) Ecosystem diversity — the variety of habitats, for example forest, wetland, desert and coral reef.</li>
+<li><strong>72.</strong> Species richness is how many species live in a place. Evenness is how equal their numbers are. Two species with 4 animals each show high evenness; 7 of one and 1 of the other show low evenness, although the richness (<mark class='y'>2 species</mark>) is the same.</li>
+<li><strong>73.</strong> A gene pool is the full set of genes and their variants in a population of one species. A large gene pool means high genetic diversity, so some individuals can survive diseases and changes in climate; a small gene pool raises the risk of extinction.</li>
+</ul>
+<h3>Topic 9 · Hotspots, megadiverse countries and endemic species</h3>
+<ul>
+<li><strong>74.</strong> (c) 36 (<mark class='b'>Conservation International</mark>).</li>
+<li><strong>75.</strong> (a) <mark class='y'>2.5%</mark>.</li>
+<li><strong>76.</strong> (a) species richness, endemism and threat.</li>
+<li><strong>77.</strong> (b) <mark class='g'>Indo-Burma</mark>.</li>
+<li><strong>78.</strong> (a) peninsular India incl. the Western and Eastern Ghats — about 2,600 endemic plants.</li>
+<li><strong>79.</strong> (b) <mark class='g'>Little Rann of Kutch</mark>.</li>
+<li><strong>80.</strong> (b) <mark class='g'>Western Ghats</mark>.</li>
+<li><strong>81.</strong> A hotspot is a region with at least 1,500 endemic vascular plant species that has lost at least <mark class='y'>70%</mark> of its original natural vegetation (<mark class='b'>Norman Myers</mark>, <mark class='y'>1988</mark>). There are 36 in the world. India has four: <mark class='g'>Himalaya</mark>, <mark class='g'>Indo-Burma</mark> (including <mark class='g'>Tripura</mark>), <mark class='g'>Western Ghats–Sri Lanka</mark> and <mark class='g'>Sundaland</mark> (<mark class='g'>Nicobar</mark> Islands).</li>
+<li><strong>82.</strong> A megadiverse country is one of 17 countries that together hold about <mark class='y'>70%</mark> of the world's species (<mark class='b'>Conservation International</mark>; Mittermeier's book <em>Megadiversity</em>, <mark class='y'>1997</mark>). The criteria include at least 5,000 endemic plants and a marine ecosystem. India is one of the 17.</li>
+<li><strong>83.</strong> An endemic species is found naturally in only one region and nowhere else in the world. Examples: the sangai deer of <mark class='g'>Manipur</mark>, the <mark class='g'>Nilgiri</mark> tahr and the lion-tailed macaque of the <mark class='g'>Western Ghats</mark>. Hotspots are defined by their large number of endemic plants.</li>
+<li><strong>84.</strong> <em>Marks: reasons 2, hotspot 1, examples with <mark class='g'>Tripura</mark> 2.</em><ul>
+<li>Reasons: a meeting point where Indian, Indo-Malayan and Indo-Chinese wildlife mix; the <mark class='g'>Himalaya</mark> meets the peninsula.</li>
+<li>Hotspot: <mark class='g'>Indo-Burma</mark> — <mark class='g'>North-East India</mark> south of the Brahmaputra, including <mark class='g'>Tripura</mark>; one of the eight "hottest hotspots".</li>
+<li>Examples: hoolock gibbon, golden langur, pig-tailed and stump-tailed macaques.</li>
+<li><mark class='g'>Tripura</mark>: Phayre's langur (state animal, Endangered), western hoolock gibbon (Endangered), capped langur (Vulnerable), Bengal slow loris (Endangered).</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 10 · Threats, IUCN Red List and Red Data Book</h3>
+<ul>
+<li><strong>85.</strong> (b) EW — Extinct in the Wild (e.g. the Hawaiian crow).</li>
+<li><strong>86.</strong> (d) Near Threatened.</li>
+<li><strong>87.</strong> (c) <mark class='y'>1966</mark>.</li>
+<li><strong>88.</strong> (b) Fontainebleau — as IUPN; renamed <mark class='y'>1956</mark>.</li>
+<li><strong>89.</strong> (b) threatened plant and animal species.</li>
+<li><strong>90.</strong> (b) a drug given to cattle — diclofenac.</li>
+<li><strong>91.</strong> (c) meloxicam.</li>
+<li><strong>92.</strong> (b) pygmy hog and pygmy hog-sucking louse.</li>
+<li><strong>93.</strong> (b) Chambal river.</li>
+<li><strong>94.</strong> (c) Gangetic dolphin.</li>
+<li><strong>95.</strong> (d) Vegetarianism.</li>
+<li><strong>96.</strong> (b) Andhra Pradesh.</li>
+<li><strong>97.</strong> (b) Bengal slow loris — capped langur is Vulnerable.</li>
+<li><strong>98.</strong> (b) neonicotinoids.</li>
+<li><strong>99.</strong> (b) an invasive alien species.</li>
+<li><strong>100.</strong> The Red Data Book records threatened species and their status. <mark class='b'>IUCN</mark> keeps the global list; in India the Botanical Survey of India (<mark class='b'>BSI</mark>) and Zoological Survey of India (<mark class='b'>ZSI</mark>) record plants and animals. In the old printed book, pink pages carried the most gravely endangered (exam answer: critically endangered) and green pages recovered species.</li>
+<li><strong>101.</strong> Marking points (5):<ol>
+<li>Threatened = umbrella group at high risk of extinction in the wild.</li>
+<li>It has three categories: Critically Endangered (CR), Endangered (EN) and Vulnerable (VU).</li>
+<li>Endangered (EN) = one category, very high risk (e.g. ≥<mark class='y'>50%</mark> fall over <mark class='y'>10 years</mark> or <mark class='y'>3 generations</mark>, whichever is longer, where causes have not stopped, or fewer than 250 mature individuals).</li>
+<li>Every endangered species is threatened; not every threatened species is endangered (VU).</li>
+<li>Examples: western hoolock gibbon, Phayre's leaf monkey, Asian elephant, tiger (EN); gharial, Great Indian Bustard (CR).</li>
+</ol>
+</li>
+<li><strong>102.</strong> Marking points (5):<ol>
+<li>Range shift uphill or poleward; alpine and island species are trapped.</li>
+<li>Timing mismatch between flowering and pollinators.</li>
+<li>Coral bleaching and ocean acidification (<mark class='g'>Lakshadweep</mark>, <mark class='g'>Gulf of Mannar</mark>).</li>
+<li>Habitat loss from sea-level rise (<mark class='g'>Sundarbans</mark>) and drying wetlands.</li>
+<li>More fires, floods, droughts, invasive species and diseases; IPCC warns of higher extinction risk. Way forward: corridors, restoration, <mark class='p'>30×30</mark>.</li>
+</ol>
+</li>
+<li><strong>103.</strong> <em>Marks: meaning 1, harm 2, examples 2.</em><ul>
+<li>Meaning: species brought from outside, usually by people, that spread fast and harm native life.</li>
+<li>Harm: outcompete natives; change habitats; carry disease; drain water (<em>Prosopis</em>); release suppressing chemicals (<em>Parthenium</em>).</li>
+<li>Examples: Lantana, water hyacinth, <em>Prosopis juliflora</em> (Kutch wild-ass habitat), Parthenium, Siam weed, African catfish (<mark class='g'>Keoladeo</mark>).</li>
+<li>Law: <mark class='y'>2022</mark> Wildlife Act amendment lets the Centre regulate invasive species; <mark class='p'>KMGBF</mark> Target 6 (cut the rate at which invasive species arrive and settle by at least <mark class='y'>50%</mark>).</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 11 · Conservation: in-situ, ex-situ, protected areas and species projects</h3>
+<ul>
+<li><strong>104.</strong> (c) <mark class='g'>Nokrek</mark> (<mark class='g'>Meghalaya</mark>). (<mark class='g'>Khangchendzonga</mark>, <mark class='g'>Sikkim</mark>, is also on the list.)</li>
+<li><strong>105.</strong> (b) <mark class='g'>Hemis</mark> (<mark class='g'>Ladakh</mark>).</li>
+<li><strong>106.</strong> (b) Botanical garden — ex-situ.</li>
+<li><strong>107.</strong> (b) National park.</li>
+<li><strong>108.</strong> (a) biosphere reserves.</li>
+<li><strong>109.</strong> (b) Marble Palace Zoo, Kolkata — <mark class='y'>1854</mark>.</li>
+<li><strong>110.</strong> (b) a circus and rescue centres.</li>
+<li><strong>111.</strong> (a) <mark class='g'>Garo Hills</mark>.</li>
+<li><strong>112.</strong> (b) camera traps and DNA from scats.</li>
+<li><strong>113.</strong> (b) elephant — <mark class='y'>2010</mark>.</li>
+<li><strong>114.</strong> (c) Kemp's ridley.</li>
+<li><strong>115.</strong> (b) Reni — Chamoli.</li>
+<li><strong>116.</strong> (b) Karnataka — Salkani, Sept <mark class='y'>1983</mark>.</li>
+<li><strong>117.</strong> (b) <mark class='p'>Environment (Protection) Act 1986</mark>.</li>
+<li><strong>118.</strong> (d) <mark class='g'>Bhitarkanika</mark>.</li>
+<li><strong>119.</strong> (b) gamkhap and mauhak.</li>
+<li><strong>120.</strong> In-situ conservation protects a species in its natural home, for example a national park or a sacred grove; it saves the whole ecosystem. Ex-situ conservation keeps it outside its home, for example a zoo or a seed bank; it saves species on the brink of extinction and helps reintroduction.</li>
+<li><strong>121.</strong> A Biodiversity Heritage Site is an area of unique or rich biodiversity that the State Government notifies, with local bodies, under the <mark class='p'>Biological Diversity Act 2002</mark>. It protects the area's species and habitats. India's first was the Nallur Tamarind Grove in Karnataka (<mark class='y'>2007</mark>).</li>
+<li><strong>122.</strong> A biosphere reserve (<mark class='b'>UNESCO</mark>'s Man and Biosphere programme) has three zones. Core: legally protected; no destructive use, only monitoring and non-destructive research. Buffer: around the core; research, education, training and limited compatible use. Transition: the outer zone, with villages, farming and sustainable use by local people.</li>
+<li><strong>123.</strong> A Marine Protected Area is a sea area where human activities are more strictly controlled than in the waters around it; in India MPAs are notified as national parks or sanctuaries. India's first marine national park: <mark class='g'>Gulf of Kutch</mark>, Gujarat (<mark class='y'>1982</mark>).</li>
+<li><strong>124.</strong> <em>Marks: structure 2, <mark class='b'>NTCA</mark> 3.</em><ul>
+<li>Core = critical tiger habitat, kept inviolate (NP/WLS status).</li>
+<li>Buffer = people and tigers coexist; limits fixed with <mark class='b'>Gram Sabha</mark> and experts.</li>
+<li>Corridors link reserves (<mark class='b'>NTCA</mark> + <mark class='b'>WII</mark>). Declared by the State on <mark class='b'>NTCA</mark>'s recommendation (s.38V).</li>
+<li><mark class='b'>NTCA</mark> (<mark class='y'>2006</mark>): statutory; Environment Minister chairs; <mark class='y'>8 experts</mark>, <mark class='y'>3 MPs</mark>.</li>
+<li>Functions: tiger count every <mark class='y'>4 years</mark>; approves Tiger Conservation Plans; central aid; no boundary change or de-notification without <mark class='b'>NTCA</mark> + <mark class='b'>NBWL</mark>.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 12 · Tripura: protected areas, forests and Rudrasagar</h3>
+<ul>
+<li><strong>125.</strong> (b) <mark class='y'>2005</mark> (8 November <mark class='y'>2005</mark>).</li>
+<li><strong>126.</strong> (c) <mark class='g'>Gumti</mark> (<mark class='y'>389.54 km²</mark>).</li>
+<li><strong>127.</strong> (c) Phayre's langur.</li>
+<li><strong>128.</strong> (c) <mark class='g'>Tripura</mark> (not <mark class='g'>Sikkim</mark>).</li>
+<li><strong>129.</strong> (a) <mark class='b'>National Wetlands Committee</mark>.</li>
+<li><strong>130.</strong> (b) <mark class='y'>1 ha</mark>.</li>
+<li><strong>131.</strong> <mark class='g'>Rudrasagar Lake</mark> (<mark class='g'>Melaghar</mark>) is <mark class='g'>Tripura</mark>'s only <mark class='g'>Ramsar</mark> site (8 Nov <mark class='y'>2005</mark>; <mark class='y'>240 ha</mark>). Fed by three streams and draining into the <mark class='g'>Gomati</mark>, it controls floods and recharges groundwater. It supports turtles, fish and winter ducks, gives fishermen a living, and draws tourists to the <mark class='g'>Neermahal</mark> palace.</li>
+<li><strong>132.</strong> Under the <mark class='y'>2017</mark> Rules a wetland is marsh, fen, peatland or water — natural or artificial, permanent or temporary, still or flowing, fresh, brackish or salt — including sea water up to <mark class='y'>6 m</mark> deep at low tide. Each state has a <mark class='b'>State Wetlands Authority</mark> chaired by its Environment Minister; a <mark class='b'>National Wetlands Committee</mark> (<mark class='b'>MoEFCC</mark> Secretary) monitors them.</li>
+<li><strong>133.</strong> <em>Marks: threats 2, measures 3.</em><ul>
+<li>Threats: heavy silt from deforestation, farming and land conversion in the catchment; farm chemicals; water hyacinth.</li>
+<li>Catchment treatment: plant trees and check erosion on the land that drains into the lake.</li>
+<li>De-silting of the lake bed.</li>
+<li>Enforce the <mark class='p'>Wetlands Rules</mark> <mark class='y'>2017</mark>: no permanent building within <mark class='y'>50 m</mark>; no waste dumping or untreated discharge.</li>
+<li><mark class='b'>State Wetlands Authority</mark> with community and fishermen's participation.</li>
+</ul>
+</li>
+<li><strong>134.</strong> <em>Marks: <mark class='g'>North-East</mark> 2, <mark class='g'>Tripura</mark> 3.</em> (Opening line for context, no separate marks: ISFR <mark class='y'>2023</mark> by the <mark class='b'>Forest Survey of India</mark> puts India's forest + tree cover at <mark class='y'>25.17%</mark>.)<ul>
+<li><mark class='g'>North-East</mark>: about <mark class='y'>67%</mark> forest and tree cover, but down about <mark class='y'>327 km²</mark> since <mark class='y'>2021</mark>.</li>
+<li><mark class='g'>Tripura</mark>: about <mark class='y'>7,585 km²</mark> of forest — about <mark class='y'>72%</mark> of its area.</li>
+<li><mark class='g'>Tripura</mark> fell from <mark class='y'>7,680 km²</mark> (<mark class='y'>2021</mark>), a loss of about <mark class='y'>95 km²</mark>.</li>
+<li>Rubber: about <mark class='y'>482 km²</mark> inside recorded forest areas (about <mark class='y'>9%</mark>); monoculture reduces biodiversity.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 13 · Constitution and the Wildlife (Protection) Act 1972</h3>
+<ul>
+<li><strong>135.</strong> (a) the same protection as the tiger.</li>
+<li><strong>136.</strong> (c) 252 — wildlife was a State subject then.</li>
+<li><strong>137.</strong> (b) statutory body.</li>
+<li><strong>138.</strong> (b) <mark class='y'>1983</mark>.</li>
+<li><strong>139.</strong> <mark class='b'>National Board for Wildlife</mark> — Prime Minister (Environment Minister vice-chair). <mark class='b'>Central Zoo Authority</mark> — Environment Minister. <mark class='b'>National Tiger Conservation Authority</mark> — Environment Minister (Minister of State vice-chair). (<mark class='b'>State Board for Wildlife</mark> — Chief Minister.)</li>
+<li><strong>140.</strong> <em>Marks: types 3, bodies and rules 2.</em><ul>
+<li>The Act defines four protected areas (s.2(24A)): national park, wildlife sanctuary, conservation reserve, community reserve (last two added <mark class='y'>2002</mark>).</li>
+<li>National park: no grazing, no private rights; sanctuary: some rights continue.</li>
+<li>Tiger reserves (s.38V, on <mark class='b'>NTCA</mark>'s recommendation); India has 58.</li>
+<li><mark class='b'>National Board for Wildlife</mark> (PM chairs) must recommend boundary changes.</li>
+<li>Eco-sensitive zones protect the surroundings.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 14 · Forest laws and the Forest Rights Act 2006</h3>
+<ul>
+<li><strong>141.</strong> (b) <mark class='b'>Baigas</mark> of <mark class='g'>Dindori</mark>, Madhya Pradesh.</li>
+<li><strong>142.</strong> (b) <mark class='y'>4 ha</mark>.</li>
+<li><strong>143.</strong> (d) <mark class='b'>Gram Sabha</mark>.</li>
+<li><strong>144.</strong> (d) <mark class='y'>90%</mark> of the money.</li>
+<li><strong>145.</strong> (d) Fish — food, fuelwood, fodder, fibre, fertiliser.</li>
+<li><strong>146.</strong> (b) extension forestry.</li>
+<li><strong>147.</strong> (b) in the joint names of both spouses.</li>
+<li><strong>148.</strong> (b) planting a forest where there was none.</li>
+<li><strong>149.</strong> Under the <mark class='p'>Indian Forest Act 1927</mark>, a reserved forest is the most restricted: everything is banned unless it is permitted. In a protected forest, people's rights are allowed unless they are specially banned. The Act also has village forests. Reserved forest gives stronger protection; protected forest allows more local use.</li>
+<li><strong>150.</strong> The <mark class='y'>2023</mark> amendment renamed the <mark class='y'>1980</mark> Act the <mark class='p'>Van (Sanrakshan Evam Samvardhan) Adhiniyam</mark> (in force 1 Dec <mark class='y'>2023</mark>). It covers notified or recorded forest. It exempts land within <mark class='y'>100 km</mark> of borders for strategic linear projects of national security, and treats government zoos outside protected areas and planned eco-tourism as forestry activities.</li>
+<li><strong>151.</strong> Under section 2, a State needs prior Central approval to: (1) de-reserve a reserved forest; (2) use forest land for non-forest purposes; (3) lease forest land to any entity (since <mark class='y'>2023</mark>); (4) clear-fell naturally grown trees. The <mark class='b'>Forest Advisory Committee</mark> advises the Centre.</li>
+<li><strong>152.</strong> The <mark class='p'>National Forest Policy</mark> <mark class='y'>1988</mark> put ecology before revenue. Its target is one-third of India's land under forest or tree cover, and two-thirds in the hills. It asked for people's participation, which led to <mark class='p'>Joint Forest Management</mark> (<mark class='y'>1990</mark>): villagers help protect forests and share the forest produce.</li>
+<li><strong>153.</strong> When a project uses forest land, the user pays for new planting, including the Net Present Value of the lost forest. The money goes into national and state funds: <mark class='y'>90%</mark> to states, <mark class='y'>10%</mark> to the Centre. <mark class='b'>CAMPA</mark> (Compensatory Afforestation Fund Management and Planning Authority) manages the funds; the <mark class='b'>CAG</mark> audits them.</li>
+<li><strong>154.</strong> Minor forest produce means all non-timber forest produce of plant origin. Examples: bamboo, cane, honey, lac, tendu leaves, medicinal plants, roots and tubers. Forest dwellers get the right to own, collect, use and sell it.</li>
+<li><strong>155.</strong> <em>Marks: provisions 3, <mark class='g'>Tripura</mark> 2.</em><ul>
+<li>Who: forest-dwelling Scheduled Tribes and Other Traditional Forest Dwellers (<mark class='y'>75 years</mark>); land occupied before 13 Dec <mark class='y'>2005</mark>.</li>
+<li>Rights: individual land actually occupied (at most <mark class='y'>4 ha</mark>), community rights (minor forest produce incl. bamboo, grazing, fishing), development facilities, Community Forest Resource.</li>
+<li><mark class='b'>Gram Sabha</mark> starts the process; rights heritable, not transferable.</li>
+<li><mark class='g'>Tripura</mark>: security of land; bamboo income.</li>
+<li>Caution: land handed over without official demarcation; the state links this to forest loss (<mark class='y'>2025</mark>).</li>
+</ul>
+</li>
+<li><strong>156.</strong> <em>Marks: IFA 2, FCA <mark class='y'>2023</mark> 3.</em><ul>
+<li>IFA <mark class='y'>1927</mark> (declared by State): reserved (most restricted); protected (rights unless banned; parts closable up to <mark class='y'>30 years</mark>); village forest. Reserved &gt; protected &gt; village.</li>
+<li><mark class='y'>2023</mark>: renamed <mark class='p'>Van (Sanrakshan Evam Samvardhan) Adhiniyam</mark>; in force 1 Dec <mark class='y'>2023</mark>; covers notified or recorded forest.</li>
+<li>Exempt: strategic projects within <mark class='y'>100 km</mark> of borders/LoC/LAC; land converted before 12 Dec <mark class='y'>1996</mark>; security works up to <mark class='y'>10 ha</mark>.</li>
+<li>Zoos/safaris outside PAs and planned eco-tourism count as forestry; leasing to any entity needs Central approval.</li>
+<li>Criticism: narrows the Godavarman "dictionary meaning" of forest.</li>
+</ul>
+</li>
+</ul>
+<h3>Topic 15 · Biological Diversity Act 2002</h3>
+<ul>
+<li><strong>157.</strong> (c) National Green Tribunal.</li>
+<li><strong>158.</strong> (c) <mark class='g'>Chennai</mark>.</li>
+<li><strong>159.</strong> (a) checking biopiracy, as patents on Indian bio-resources need its approval.</li>
+<li><strong>160.</strong> Biological resources are plants, animals and micro-organisms, their parts, genetic material and derivatives with actual or potential use. Left out: value-added products and human genetic material. Resources normally traded as commodities are also exempt.</li>
+<li><strong>161.</strong> (1) National: <mark class='b'>National Biodiversity Authority</mark> (<mark class='b'>NBA</mark>), <mark class='g'>Chennai</mark> — approves access by foreigners and IPR on Indian bio-resources. (2) State: <mark class='b'>State Biodiversity Board</mark> (<mark class='b'>SBB</mark>) — receives prior notice before Indians use bio-resources commercially. (3) Local: <mark class='b'>Biodiversity Management Committee</mark> (<mark class='b'>BMC</mark>) in each panchayat — prepares the People's Biodiversity Register.</li>
+<li><strong>162.</strong> <em>Marks: three tiers 3, <mark class='b'>BMC</mark> 2.</em><ul>
+<li>Purpose: carry out the <mark class='b'>CBD</mark> (<mark class='y'>1992</mark>) — conserve, use sustainably, share benefits fairly.</li>
+<li><mark class='b'>NBA</mark> (<mark class='g'>Chennai</mark>): approves access by foreigners, NRIs and foreign-controlled companies, and IPR.</li>
+<li><mark class='b'>SBB</mark>: prior intimation for commercial use by Indians; advises the State.</li>
+<li><mark class='b'>BMC</mark> in every panchayat and municipality: 7–<mark class='y'>11 members</mark> as the State prescribes.</li>
+<li><mark class='b'>BMC</mark> prepares the People's Biodiversity Register, can levy collection fees, issues certificates of origin for cultivated medicinal plants.</li>
+</ul>
+</li>
+</ul>
+<h3>Practice test key</h3>
+<ul>
+<li><strong>Q1:</strong> (i) (b); (ii) (b); (iii) (b); (iv) (c); (v) (b); (vi) (c).</li>
+<li><strong>Q2:</strong> (model answers, 40–50 words)</li>
+<li>(i) Carrying capacity (K) is the largest population that an environment can support with its food, water and space. In logistic growth the S-shaped curve levels off at K. Growth slows as numbers come near K, because food and space start to run short.</li>
+<li>(ii) Habitat is the place where a species lives — its "address", for example a pond. Niche is its whole role and way of life — "address + job": what it eats, where it lives and when it is active, for example a frog in the pond that eats insects at night.</li>
+<li>(iii) An ecotone is the zone where two ecosystems meet, such as a forest edge meeting grassland. The edge effect is the tendency of an ecotone to hold more species than either side, because species of both habitats meet there. Example: many birds live at forest edges.</li>
+<li>(iv) See question 69 in the key (any two reasons).</li>
+<li>(v) Five processes that work at the same time: fragmentation (earthworms break dead matter into pieces), leaching (soluble nutrients sink into the soil), catabolism (microbe enzymes break it down), humification (humus forms) and mineralisation (humus breaks down and releases nutrients).</li>
+<li>(vi) (1) Individual land actually occupied, at most <mark class='y'>4 ha</mark>. (2) Community rights: grazing, fishing and ownership of minor forest produce including bamboo. (3) Forest land for government-run facilities such as schools (less than <mark class='y'>1 ha</mark> each). (4) Community Forest Resource right to protect and manage the forest. (The Act lists more rights; these are the main kinds.)</li>
+<li><strong>Q3:</strong></li>
+<li>(i) <em>Marks: diagram 2, steps 3.</em><ul>
+<li>Fixation: N₂ → ammonia by <em>Rhizobium</em> (root nodules), <em>Azotobacter</em>, cyanobacteria; Haber–Bosch in industry. Lightning makes nitrogen oxides that reach the soil as nitrate.</li>
+<li>Nitrification: ammonium → nitrite (<em>Nitrosomonas</em>) → nitrate (<em>Nitrobacter</em>).</li>
+<li>Assimilation: plants take up nitrate; animals eat plants.</li>
+<li>Ammonification: decay of dead matter returns ammonia/ammonium to the soil.</li>
+<li>Denitrification: nitrate → N₂ gas (<em>Pseudomonas</em>).</li>
+<li>Diagram: a cycle, not a straight line — air N₂ → soil ammonium → nitrite → nitrate → plants and animals → back to ammonium; nitrate → N₂ (Figure 2.3).</li>
+</ul>
+</li>
+<li>(ii) <em>Marks: threats explained 3, <mark class='g'>Tripura</mark> examples 1, way forward 1.</em><ul>
+<li>HIPPO + C: Habitat loss and fragmentation (forests cut into patches); Invasive alien species (water hyacinth, Lantana crowd out native plants); Pollution (poisons water and soil); human Population pressure (more land taken); Overexploitation (poaching, overfishing); Climate change (range shift, coral bleaching).</li>
+<li><mark class='g'>Tripura</mark>: short jhum cycle stops forest regrowth; rubber monoculture replaces natural forest; encroachment; fire-prone forests.</li>
+<li>Way forward: protected areas, corridors, controlled rubber expansion, settled farming.</li>
+</ul>
+</li>
+<li>(iii) <em>Marks: national park vs sanctuary 3, zones 2.</em><ul>
+<li>National park: no grazing and no private rights (settled before final notification); protects the whole ecosystem.</li>
+<li>Wildlife sanctuary: some rights continue; grazing regulated by the <mark class='b'>Chief Wildlife Warden</mark>; often set up for particular species but protects their habitat too.</li>
+<li>Both: boundaries change only on the <mark class='b'>National Board for Wildlife</mark>'s recommendation.</li>
+<li>Biosphere reserve zones: core (no destructive use), buffer (research, education, limited use), transition (villages, sustainable use).</li>
+</ul>
+</li>
+</ul>
+<p><strong>Marks checklist (use for self-marking):</strong></p>
+<ul>
+<li>1-mark: the correct option letter, written in the answer script.</li>
+<li>2-mark: answer every part of the question in 40–50 words (for example, a definition plus one example, or the two things being compared).</li>
+<li>5-mark: follow the suggested split of marks given with each answer above: every part the question asks for (named steps, a diagram, a comparison, examples) earns its own marks.</li>
+</ul>
+<p><strong>Source gaps (logged, not invented):</strong> no official TPSC answer keys were seen for any year. The <mark class='y'>2019</mark> conference-venue answer (question 63) is the best-supported reading only.</p>
+</div><div id="zoom"><img alt=""></div><script>
+document.addEventListener('click',function(e){var z=document.getElementById('zoom');
+ if(e.target.closest('#zoom')){z.style.display='none';return;}
+ var i=e.target.closest('img'); if(i){z.querySelector('img').src=i.src; z.style.display='flex';}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')document.getElementById('zoom').style.display='none';});
+</script></body></html>

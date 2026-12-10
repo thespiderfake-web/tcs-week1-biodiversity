@@ -58,6 +58,8 @@
         <button data-tab="current-affairs" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-emerald-100 hover:bg-white/10">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="newspaper" class="lucide lucide-newspaper w-4 h-4"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path><path d="M18 14h-8"></path><path d="M15 18h-5"></path><path d="M10 6h8v4h-8V6Z"></path></svg><span>Current Affairs</span>
         </button>
+        <a href="./notes.html" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-amber-200 hover:bg-white/10 whitespace-nowrap">&#128214; Full Notes</a>
+        <a href="./questions.html" class="px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-amber-200 hover:bg-white/10 whitespace-nowrap">&#9997; Question Pack</a>
         <button data-tab="practice" class="nav-tab px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold transition flex items-center gap-1.5 text-emerald-100 hover:bg-white/10">
           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="check-circle-2" class="lucide lucide-check-circle-2 w-4 h-4"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg><span>Practice</span>
         </button>
@@ -231,6 +233,7 @@
 
     <!-- TAB 4: PRACTICE ARENA -->
     <section id="tab-practice" class="hidden space-y-6">
+      <a href="./questions.html" class="block p-4 rounded-2xl bg-indigo-50 border border-indigo-200 text-indigo-900 hover:bg-indigo-100"><span class="font-bold">Full Week 1 question pack &rarr;</span> <span class="text-sm">genuine TPSC PYQs and probable questions, topic by topic: 1-mark MCQs, 2-mark and 5-mark questions, a timed 25-mark test, and the answer key at the end.</span></a>
       <!-- Score & Filter Bar -->
       <div class="bg-white rounded-2xl border border-slate-200 p-4 shadow-sm flex flex-wrap items-center justify-between gap-4">
         <div class="flex flex-wrap items-center gap-2" id="quizUnitFilter">
@@ -1053,7 +1056,7 @@
               ${readAlong(t)}
             </div>
             <div class="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs">
-              <span class="text-slate-400">Voice: ${fmtMin(trackLength(t.id))} min</span>
+              <a href="./notes.html#unit-${t.unit}" class="text-emerald-700 hover:text-emerald-900 font-semibold">&#128214; Full notes, Unit ${t.unit}</a>
               <button data-jump-quiz="${t.unit}" class="text-slate-600 hover:text-slate-900 font-semibold flex items-center gap-1">
                 Practice Unit ${t.unit} <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
               </button>
